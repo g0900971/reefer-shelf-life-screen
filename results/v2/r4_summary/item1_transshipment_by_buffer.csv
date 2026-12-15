@@ -1,0 +1,17 @@
+Buffer,Deadline,Freight_delta,Cells,Feasible,Hub_acceptable,Hub_least_cost,Hub_breach_below_direct,Hub_least_cost_knife,Hub_cost_gap_lt50
+B120,buyer,-300.0,4900,1913,8,0,0,0,0
+B120,buyer,0.0,4900,1913,8,0,0,0,0
+B120,route_own,-300.0,4900,1921,370,19,0,4,9
+B120,route_own,0.0,4900,1921,370,8,0,4,0
+B60,buyer,-300.0,4900,1913,230,0,17,0,0
+B60,buyer,0.0,4900,1913,230,0,17,0,0
+B60,route_own,-300.0,4900,1923,541,51,17,0,23
+B60,route_own,0.0,4900,1923,541,14,17,0,4
+B96,buyer,-300.0,4900,1913,43,0,0,0,0
+B96,buyer,0.0,4900,1913,43,0,0,0,0
+B96,route_own,-300.0,4900,1921,435,31,0,11,8
+B96,route_own,0.0,4900,1921,435,8,0,0,0
+Bhub,buyer,-300.0,4900,1913,35,0,0,0,0
+Bhub,buyer,0.0,4900,1913,35,0,0,0,0
+Bhub,route_own,-300.0,4900,1921,419,27,0,0,9
+Bhub,route_own,0.0,4900,1921,419,8,0,0,0

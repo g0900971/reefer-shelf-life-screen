@@ -1,0 +1,15 @@
+Deadline,Freight_delta,Corridor,h,po,n
+route_own,-300.0,C4,leg_all,0.5,10
+route_own,-300.0,C4,leg_all,1.0,8
+route_own,-300.0,C5,24,0.0,13
+route_own,-300.0,C5,24,0.25,14
+route_own,-300.0,C5,24,0.5,14
+route_own,-300.0,C5,24,1.0,12
+route_own,-300.0,C5,48,0.0,2
+route_own,-300.0,C5,48,0.25,1
+route_own,-300.0,C5,48,0.5,1
+route_own,-300.0,C5,48,1.0,1
+route_own,-300.0,C5,leg_all,0.5,6
+route_own,0.0,C4,leg_all,0.5,4
+route_own,0.0,C4,leg_all,1.0,8
+route_own,0.0,C5,leg_all,0.5,6

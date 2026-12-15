@@ -1,0 +1,24 @@
+{
+  "script": "run_v2_r5_paper.py",
+  "calibration_sha256": "279c7106ca8a",
+  "code": {
+    "git_head": "cc9c7bda62438b6af11acea2bc2996707173b77a",
+    "src_v2_sha256": "e82e73dc6710397c"
+  },
+  "inputs": [
+    "data_v2/calibration.csv",
+    "results/v2/r5_thresholds",
+    "results/v2/r4_map",
+    "results/v2/r5_map_exo",
+    "results/v2/r5_gate_power",
+    "results/v2/r5_screen",
+    "results/v2/r3_dwell",
+    "results/v2/r4_dwell",
+    "results/v2/r4_summary"
+  ],
+  "marks": {
+    "dagger": "service-limited",
+    "asterisk": "knife-edge",
+    "inequality": "censored"
+  }
+}

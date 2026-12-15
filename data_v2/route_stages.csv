@@ -1,0 +1,57 @@
+Corridor,Route,Stage,Post_Hub,Nominal_h,Source
+C1,C1-direct,origin_dwell,False,36.0,origin_dwell_planned
+C1,C1-direct,sail,False,139.13,"1679 nm [sourcing_notes/network_sheet.md:L87 (P151)] / 14 kn + 1 x 19.2 h port call [sourcing_notes/network_sheet.md:L188 (RMT25 world median container-ship time in port 0.8 d, per intermediate call; UNVERIFIED (HTTP 403))]"
+C1,C1-direct,dest_dwell,False,81.6,dest_dwell_planned
+C1,C1-direct,TOTAL,,256.73,deadline D = 328.7 h
+C1,C1-via-HKG,origin_dwell,False,36.0,origin_dwell_planned
+C1,C1-via-HKG,feeder,False,84.7,"917 nm [sourcing_notes/network_sheet.md:L55 (P151)] / 14 kn + 1 x 19.2 h port call [sourcing_notes/network_sheet.md:L188 (RMT25 world median container-ship time in port 0.8 d, per intermediate call; UNVERIFIED (HTTP 403))]"
+C1,C1-via-HKG,hub_dwell,True,60.0,hub_buffer
+C1,C1-via-HKG,onward,True,78.06,"824 nm [sourcing_notes/network_sheet.md:L66 (P151 (HK table; 831 in Shanghai table))] / 14 kn + 1 x 19.2 h port call [sourcing_notes/network_sheet.md:L188 (RMT25 world median container-ship time in port 0.8 d, per intermediate call; UNVERIFIED (HTTP 403))]"
+C1,C1-via-HKG,dest_dwell,True,81.6,dest_dwell_planned
+C1,C1-via-HKG,TOTAL,,340.36,deadline D = 328.7 h
+C2,C2-direct,origin_dwell,False,36.0,origin_dwell_planned
+C2,C2-direct,sail,False,142.79,1999 nm [sourcing_notes/network_sheet.md:L86 (P151)] / 14 kn
+C2,C2-direct,dest_dwell,False,115.2,dest_dwell_planned
+C2,C2-direct,TOTAL,,293.99,deadline D = 366.0 h
+C2,C2-via-HKG,origin_dwell,False,36.0,origin_dwell_planned
+C2,C2-via-HKG,feeder,False,84.7,"917 nm [sourcing_notes/network_sheet.md:L55 (P151)] / 14 kn + 1 x 19.2 h port call [sourcing_notes/network_sheet.md:L188 (RMT25 world median container-ship time in port 0.8 d, per intermediate call; UNVERIFIED (HTTP 403))]"
+C2,C2-via-HKG,hub_dwell,True,60.0,hub_buffer
+C2,C2-via-HKG,onward,True,120.0,"sourcing_notes/network_sheet.md:L145 (HK-Pusan 4-7 d; median of AX2 4, KC2/KCI 5, AX1 7)"
+C2,C2-via-HKG,dest_dwell,True,115.2,dest_dwell_planned
+C2,C2-via-HKG,TOTAL,,415.9,deadline D = 366.0 h
+C3,C3-direct,origin_dwell,False,36.0,origin_dwell_planned
+C3,C3-direct,sail,False,168.0,"sourcing_notes/network_sheet.md:L138 (CMP-TYO ~7 d, ONE pro-forma)"
+C3,C3-direct,dest_dwell,False,72.0,dest_dwell_planned
+C3,C3-direct,TOTAL,,276.0,deadline D = 348.0 h
+C3,C3-via-HKG,origin_dwell,False,36.0,origin_dwell_planned
+C3,C3-via-HKG,feeder,False,84.7,"917 nm [sourcing_notes/network_sheet.md:L55 (P151)] / 14 kn + 1 x 19.2 h port call [sourcing_notes/network_sheet.md:L188 (RMT25 world median container-ship time in port 0.8 d, per intermediate call; UNVERIFIED (HTTP 403))]"
+C3,C3-via-HKG,hub_dwell,True,60.0,hub_buffer
+C3,C3-via-HKG,onward,True,120.0,"sourcing_notes/network_sheet.md:L143 (LCH-TYO 9 d minus LCH-HKG 4 d, 2018 pro-forma (derived))"
+C3,C3-via-HKG,dest_dwell,True,72.0,dest_dwell_planned
+C3,C3-via-HKG,TOTAL,,372.7,deadline D = 348.0 h
+C4,C4-direct,origin_dwell,False,36.0,origin_dwell_planned
+C4,C4-direct,sail,False,144.0,"sourcing_notes/network_sheet.md:L162 (Haiphong-Busan 5 d 5 h to ~6 d, aggregator SEC; upper end; UNVERIFIED: no carrier-published transit)"
+C4,C4-direct,dest_dwell,False,115.2,dest_dwell_planned
+C4,C4-direct,TOTAL,,295.2,deadline D = 367.2 h
+C4,C4-via-HKG,origin_dwell,False,36.0,origin_dwell_planned
+C4,C4-via-HKG,feeder,False,53.27,"477 nm [sourcing_notes/network_sheet.md:L56 (P151)] / 14 kn + 1 x 19.2 h port call [sourcing_notes/network_sheet.md:L188 (RMT25 world median container-ship time in port 0.8 d, per intermediate call; UNVERIFIED (HTTP 403))]"
+C4,C4-via-HKG,hub_dwell,True,60.0,hub_buffer
+C4,C4-via-HKG,onward,True,120.0,"sourcing_notes/network_sheet.md:L145 (HK-Pusan 4-7 d; median of AX2 4, KC2/KCI 5, AX1 7)"
+C4,C4-via-HKG,dest_dwell,True,115.2,dest_dwell_planned
+C4,C4-via-HKG,TOTAL,,384.47,deadline D = 367.2 h
+C5,C5-direct,origin_dwell,False,36.0,origin_dwell_planned
+C5,C5-direct,sail,False,168.0,"sourcing_notes/network_sheet.md:L142 (HPH-TYO ~7 d via Kaohsiung, ONE pro-forma)"
+C5,C5-direct,dest_dwell,False,72.0,dest_dwell_planned
+C5,C5-direct,TOTAL,,276.0,deadline D = 348.0 h
+C5,C5-via-HKG,origin_dwell,False,36.0,origin_dwell_planned
+C5,C5-via-HKG,feeder,False,53.27,"477 nm [sourcing_notes/network_sheet.md:L56 (P151)] / 14 kn + 1 x 19.2 h port call [sourcing_notes/network_sheet.md:L188 (RMT25 world median container-ship time in port 0.8 d, per intermediate call; UNVERIFIED (HTTP 403))]"
+C5,C5-via-HKG,hub_dwell,True,60.0,hub_buffer
+C5,C5-via-HKG,onward,True,120.0,"sourcing_notes/network_sheet.md:L143 (LCH-TYO 9 d minus LCH-HKG 4 d, 2018 pro-forma (derived))"
+C5,C5-via-HKG,dest_dwell,True,72.0,dest_dwell_planned
+C5,C5-via-HKG,TOTAL,,341.27,deadline D = 348.0 h
+C5,C5-via-KHH,origin_dwell,False,36.0,origin_dwell_planned
+C5,C5-via-KHH,feeder,False,48.0,"ONE East Asia-Japan Service 2026, JVH northbound transit table HPH->KHH 2 d (verified, data_v2/source_verification.csv)"
+C5,C5-via-KHH,hub_dwell,True,60.0,hub_buffer
+C5,C5-via-KHH,onward,True,115.74,"1352 nm [searoute (Eurostat MARNET)] / 14 kn + 1 x 19.2 h port call [sourcing_notes/network_sheet.md:L188 (RMT25 world median container-ship time in port 0.8 d, per intermediate call; UNVERIFIED (HTTP 403))]"
+C5,C5-via-KHH,dest_dwell,True,72.0,dest_dwell_planned
+C5,C5-via-KHH,TOTAL,,331.74,deadline D = 348.0 h

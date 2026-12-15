@@ -1,0 +1,35 @@
+\begin{table}[!ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Replications of the whole screen on cases near the acceptance boundary (50 per case)}
+\label{tab:screen}
+\begin{tabular}{p{3.6cm}p{4.5cm}rrrll}
+\toprule
+Case & Setting & Runs & Selec- & Failing & False approvals & Passing selections \\
+ & & & tions & selections & & deployed \\
+\midrule
+C3, fails ES by a small margin & $r$ 1.00, 20\,d, miss 0.20, 72\,h, RO & 50 & 1 & 1 & 0/1 [0.00, 0.97] & -- \\
+C2, fails ES by a small margin & $r$ 0.60, 10\,d, miss 0, 168\,h, BF & 50 & 2 & 2 & 0/2 [0.00, 0.84] & -- \\
+C5, fails ES by a small margin & $r$ 0.60, 12\,d, miss 0.20, 24\,h, RO & 50 & 0 & 0 & -- & -- \\
+C1, fails ES by a small margin & $r$ 0.95, 18\,d, miss 0.10, 72\,h, RO & 50 & 1 & 1 & 0/1 [0.00, 0.97] & -- \\
+C1, fails ES by a small margin & $r$ 0.86, 16\,d, miss 0.20, 48\,h, BF & 50 & 2 & 2 & 0/2 [0.00, 0.84] & -- \\
+C4, fails ES by a small margin & $r$ 0.73, 14\,d, miss 0.10, 48\,h, BF & 50 & 2 & 2 & 0/2 [0.00, 0.84] & -- \\
+C5, passes by a small margin & $r$ 0.73, 18\,d, miss 0.05, 168\,h, RO & 50 & 6 & 0 & -- & 2/6 [0.04, 0.78] \\
+C1, passes by a small margin & $r$ 0.95, 22\,d, miss 0.10, 120\,h, BF & 50 & 37 & 0 & -- & 21/37 [0.39, 0.73] \\
+C4, passes by a small margin & $r$ 0.73, 14\,d, miss 0.05, 48\,h, RO & 50 & 13 & 0 & -- & 3/13 [0.05, 0.54] \\
+C5, passes by a small margin & $r$ 0.73, 16\,d, miss 0.10, 72\,h, RO & 50 & 4 & 0 & -- & 2/4 [0.07, 0.93] \\
+C2, fails breach & $r$ 0.73, 12\,d, miss 0.10, 24\,h, BF, $\Gamma$ 48 & 50 & 0 & 0 & -- & -- \\
+C5, fails service & $r$ 0.60, 14\,d, miss 0.10, 168\,h, BF, $\Gamma$ 48 & 50 & 0 & 0 & -- & -- \\
+C5, transshipment least-cost & $r$ 0.60, 20\,d, miss 0.10, per-leg, RO, $\Gamma$ 36, $-$\$300 & 50 & 21 & 0 & -- & 15/21 [0.48, 0.89] \\
+Pooled: fails breach &  & 50 & 0 & 0 & -- & -- \\
+Pooled: fails service &  & 50 & 0 & 0 & -- & -- \\
+Pooled: transshipment least-cost &  & 50 & 21 & 0 & -- & 15/21 [0.48, 0.89] \\
+Pooled: fails ES by a small margin &  & 300 & 8 & 8 & 0/8 [0.00, 0.37] & -- \\
+Pooled: passes by a small margin &  & 200 & 60 & 0 & -- & 28/60 [0.34, 0.60] \\
+Pooled: all cases &  & 650 & 89 & 8 & 0/8 [0.00, 0.37] & 43/81 [0.42, 0.64] \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\scriptsize \emph{Notes.} Setting: decay ratio, transit budget, origin miss probability (normal regime), wait per missed sailing, deadline reading (BF buyer-fixed, RO route-own), and where they differ from the reference, $\Gamma$ in SEH and a transshipment freight \$300 lower. A selection is a candidate that passes the screening tests with a service lower bound $\geq0.955$ and is taken to the single confirmation; runs with no such candidate are rejected at the screen. Failing/passing: whether the selected policy meets the requirements on the reference population (100{,}000 scenarios). False approvals = deployed failing selections / failing selections; intervals are exact two-sided 95\%. Each replication draws fresh screening and confirmation samples of 1{,}000 scenarios each. The cases were chosen from the map to sit near the boundary, so the rates are not rates over the map.\end{minipage}
+\end{table}

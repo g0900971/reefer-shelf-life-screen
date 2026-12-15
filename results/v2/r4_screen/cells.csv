@@ -1,0 +1,4 @@
+h,po,Corridor,r,Cap,Deadline,Freight_delta,Gamma,Class,Policy,Margin,True_breach,True_ES,True_service
+leg_all,0.5,C5,0.6,480.0,route_own,-300.0,36.0,T,C5-via-HKG int,10000.0,,,
+168,0.5,C5,0.6,336.0,buyer,0.0,48.0,S,C5-direct int,0.009129999999999971,,,0.94087
+24,0.5,C2,0.73,288.0,buyer,0.0,48.0,B,C2-direct int,0.007709999999999995,0.10771,42.72132658636988,

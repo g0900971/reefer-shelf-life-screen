@@ -1,0 +1,34 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Parameters that drive the results}
+\label{tab:calibration}
+\begin{tabular}{lll}
+\toprule
+Parameter & Value & Unit \\
+\midrule
+Share of congested regime & 0.30 &  \\
+Mean berth wait at a congested hub & 48 & h \\
+Planned hub connection buffer & 60 & h \\
+Minimum connection time & 24 & h \\
+Total missed-sailing share at hub, normal & 0.20 &  \\
+Total missed-sailing share at hub, congested & 0.42 &  \\
+Next sailing also missed (blank/full), normal & 0.20 &  \\
+Origin missed-sailing probability, normal (reference) & 0.10 &  \\
+Re-booking wait rule & per leg, same carrier &  \\
+Shelf life at 10\,$^\circ$C & 720 & h \\
+Decay ratio $r$ (6\,$^\circ$C / 10\,$^\circ$C) & 0.73 &  \\
+Shelf life required on receipt & 14 & d \\
+Cargo value per forty-foot container & 20{,}000 & USD \\
+Expected-shortfall target $\Gamma$ & 24 & SEH \\
+Breach limit $\beta$ & 0.10 &  \\
+On-time service target & 0.95 &  \\
+Allowance cap & 240 & h \\
+Deadline slack over planned transit & 72 & h \\
+Freight per forty-foot container & 1{,}518 & USD \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} The source or basis of every value is given in the supplement (Table~\ref{tab:calibration_full}). The allowance is set in 12\,h steps. The origin missed-sailing probability and the wait rule are varied in every threshold table.\end{minipage}
+\end{table}

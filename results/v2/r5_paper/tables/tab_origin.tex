@@ -1,0 +1,22 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Largest tolerable normal-regime origin missed-sailing probability ($r=0.73$)}
+\label{tab:origin}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Weekly re-booking (168\,h)} & \multicolumn{3}{c}{Re-booking within 48\,h} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Corridor & 16\,d & 20\,d & 22\,d & 16\,d & 20\,d & 22\,d \\
+\midrule
+C1 Cat Lai--Shanghai & 0.05 & 0.11$^{\dagger}$ & 0.11$^{\dagger}$ & $\geq 0.40$ & $\geq 0.40$ & $\geq 0.40$ \\
+C2 Cat Lai--Busan & 0.04 & 0.11$^{\dagger}$ & 0.11$^{\dagger}$ & $\geq 0.40$ & $\geq 0.40$ & $\geq 0.40$ \\
+C3 Cat Lai--Tokyo & 0.05 & 0.11$^{\dagger}$ & 0.11$^{\dagger}$ & $\geq 0.40$ & $\geq 0.40$ & $\geq 0.40$ \\
+C4 Hai Phong--Busan & 0.03 & 0.11$^{\dagger}$ & 0.11$^{\dagger}$ & $\geq 0.40$ & $\geq 0.40$ & $\geq 0.40$ \\
+C5 Hai Phong--Tokyo & 0.02 & 0.08$^{\dagger}$ & 0.08$^{\dagger}$ & 0.25 & $\geq 0.40$ & $\geq 0.40$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} Fixed conditions: hub missed-sailing share imposed as a total (0.20 normal, 0.42 congested), buyer-fixed deadline (planned direct gate-to-gate transit + 72\,h), equal freight on all routes, 60\,h planned hub buffer, expected-shortfall (ES) target $\Gamma=24$\,SEH, breach limit $\beta=0.10$, on-time service 0.95, allowance in 12\,h steps up to 240\,h. Transit budget = quality limit in days of shelf life at the standard setpoint (10\,$^\circ$C); with a shelf life of 30\,d it equals $30-R$ days, where $R$ is the shelf life required on receipt in days. Model results, not field estimates. Columns: transit budget. The congested-regime probability is 2.1 times the normal one (capped at 1). Searched 0--0.40 in steps of 0.01. $^{\dagger}$ set by on-time service: no policy reaches 95\% service within the 240\,h allowance cap. Inequality signs mark values beyond the range searched.\end{minipage}
+\end{table}

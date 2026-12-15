@@ -1,0 +1,21 @@
+Corridor,Label,Option,Included,Reason
+C1,Cat Lai -> Shanghai,direct,True,documented same-vessel service: SITC (LCB-HCM-Ningbo-Shanghai) [sourcing_notes/network_sheet.md:L155]
+C1,Cat Lai -> Shanghai,via HKG,True,feeder documented: Interasia/Wan Hai (Cat Lai-Danang-HK); onward documented: HASCO (HK-Taichung-Shanghai); detour 1.04 (<= 1.25)
+C1,Cat Lai -> Shanghai,via SIN,False,feeder NOT documented in sheet sec. 2a; onward NOT documented in sheet sec. 2a; detour 1.70 (> 1.25)
+C1,Cat Lai -> Shanghai,via KHH,False,feeder NOT documented in sheet sec. 2a; onward NOT documented in sheet sec. 2a; detour 1.05 (<= 1.25)
+C2,Cat Lai -> Busan,direct,True,documented same-vessel service: PIL KCI / CNC KI8 (HCMC-Busan) [sourcing_notes/network_sheet.md:L146; sourcing_notes/network_sheet.md:L149]
+C2,Cat Lai -> Busan,via HKG,True,feeder documented: Interasia/Wan Hai (Cat Lai-Danang-HK); onward documented: ONE AX1/AX2/KC2/KCI (HK-Pusan); detour 1.03 (<= 1.25)
+C2,Cat Lai -> Busan,via SIN,False,feeder NOT documented in sheet sec. 2a; onward NOT documented in sheet sec. 2a; detour 1.58 (> 1.25)
+C2,Cat Lai -> Busan,via KHH,False,feeder NOT documented in sheet sec. 2a; onward NOT documented in sheet sec. 2a; detour 1.04 (<= 1.25)
+C3,Cat Lai -> Tokyo,direct,True,documented same-vessel service: ONE JTi (Cai Mep-Tokyo) [sourcing_notes/network_sheet.md:L138]
+C3,Cat Lai -> Tokyo,via HKG,True,feeder documented: Interasia/Wan Hai (Cat Lai-Danang-HK); onward documented: ONE JTV3 / COSCO (HK-Tokyo); detour 1.03 (<= 1.25)
+C3,Cat Lai -> Tokyo,via SIN,False,feeder NOT documented in sheet sec. 2a; onward NOT documented in sheet sec. 2a; detour 1.46 (> 1.25)
+C3,Cat Lai -> Tokyo,via KHH,False,feeder NOT documented in sheet sec. 2a; onward documented: >= 8 Kaohsiung-Tokyo loops (TYO22); detour 1.02 (<= 1.25)
+C4,Hai Phong -> Busan,direct,True,documented same-vessel service: ONE KCS (Haiphong-Shekou-Pusan) [sourcing_notes/network_sheet.md:L144]
+C4,Hai Phong -> Busan,via HKG,True,feeder documented: COSCO/HASCO (Hai Phong-Qinzhou/Nansha-HK); onward documented: ONE AX1/AX2/KC2/KCI (HK-Pusan); detour 1.00 (<= 1.25)
+C4,Hai Phong -> Busan,via SIN,False,feeder NOT documented in sheet sec. 2a; onward NOT documented in sheet sec. 2a; detour 2.38 (> 1.25)
+C4,Hai Phong -> Busan,via KHH,False,feeder documented: ONE JVH (Haiphong-Kaohsiung); onward NOT documented in sheet sec. 2a; detour 1.10 (<= 1.25)
+C5,Hai Phong -> Tokyo,direct,True,documented same-vessel service: ONE JVH (Haiphong-Kaohsiung-Hakata-Tokyo) [sourcing_notes/network_sheet.md:L142]
+C5,Hai Phong -> Tokyo,via HKG,True,feeder documented: COSCO/HASCO (Hai Phong-Qinzhou/Nansha-HK); onward documented: ONE JTV3 / COSCO (HK-Tokyo); detour 1.00 (<= 1.25)
+C5,Hai Phong -> Tokyo,via SIN,False,feeder NOT documented in sheet sec. 2a; onward NOT documented in sheet sec. 2a; detour 2.06 (> 1.25)
+C5,Hai Phong -> Tokyo,via KHH,True,feeder documented: ONE JVH (Haiphong-Kaohsiung); onward documented: >= 8 Kaohsiung-Tokyo loops (TYO22); detour 1.05 (<= 1.25)

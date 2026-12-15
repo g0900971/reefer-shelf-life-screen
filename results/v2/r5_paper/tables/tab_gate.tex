@@ -1,0 +1,36 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Probability that each screening test passes a policy, against its true value}
+\label{tab:gate}
+\begin{tabular}{llrrr}
+\toprule
+Requirement & True value & $n=250$ & $n=1{,}000$ & $n=4{,}000$ \\
+\midrule
+ES / $\Gamma$ & 0.6 & 0.456 & 0.819 & 1.000 \\
+ & 0.7 & 0.335 & 0.586 & 0.964 \\
+ & 0.8 & 0.265 & 0.354 & 0.747 \\
+ & 0.9 & 0.189 & 0.183 & 0.319 \\
+ & 1 & 0.099 & 0.078 & 0.057 \\
+ & 1.1 & 0.064 & 0.033 & 0.007 \\
+ & 1.2 & 0.053 & 0.006 & 0.000 \\
+ & 1.3 & 0.041 & 0.001 & 0.000 \\
+breach / $\beta$ & 0.5 & 0.871 & 1.000 & 1.000 \\
+ & 0.75 & 0.346 & 0.885 & 1.000 \\
+ & 0.9 & 0.083 & 0.274 & 0.698 \\
+ & 1 & 0.028 & 0.045 & 0.033 \\
+ & 1.1 & 0.012 & 0.004 & 0.000 \\
+ & 1.25 & 0.002 & 0.000 & 0.000 \\
+ & 1.5 & 0.000 & 0.000 & 0.000 \\
+service & 0.93 & 0.000 & 0.000 & 0.000 \\
+ & 0.94 & 0.004 & 0.001 & 0.000 \\
+ & 0.95 & 0.030 & 0.046 & 0.051 \\
+ & 0.96 & 0.122 & 0.407 & 0.913 \\
+ & 0.97 & 0.363 & 0.942 & 1.000 \\
+ & 0.98 & 0.791 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} A fixed policy (Cat Lai--Busan direct, 6\,$^\circ$C) whose true value is set by moving the quality limit (ES, breach) or the deadline (service); 1{,}000 samples of $n$ scenarios each. Tests: bootstrap upper bound of ES (2{,}000 resamples) $\leq\Gamma$; Clopper--Pearson upper bound of the breach probability $\leq\beta$; Clopper--Pearson lower bound of service $\geq0.95$; all one-sided at 95\%. Rows at 1 (ES, breach) and 0.95 (service) give the size of each test. Binomial standard errors are at most 0.016.\end{minipage}
+\end{table}

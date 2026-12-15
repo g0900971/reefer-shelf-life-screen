@@ -1,0 +1,40 @@
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrlrrrrrlll}
+\caption{Modeled transshipment dwell (days) against the reported figures}\label{tab:dwell}\\
+\toprule
+Share & Wait (h) & Buffer (h) & Hub & Normal & Congested & Mixed & Mixed p90 & P(miss), cong. & Share ok & Mean ok & Regime ok \\
+\midrule
+\endfirsthead
+\toprule
+Share & Wait (h) & Buffer (h) & Hub & Normal & Congested & Mixed & Mixed p90 & P(miss), cong. & Share ok & Mean ok & Regime ok \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+total & 168 & 60 & Hong Kong & 4.2 & 5.0--5.2 & 4.4--4.5 & 9.9 & 0.42 & yes & no & no \\
+total & 168 & 60 & Kaohsiung & 4.2 & 6.0 & 4.7 & 10.1 & 0.42 & yes & no & no \\
+total & 168 & 96 & Hong Kong & 5.7 & 6.7--6.8 & 6.0 & 11.5--11.6 & 0.42 & yes & yes & no \\
+total & 168 & 96 & Kaohsiung & 5.7 & 7.3 & 6.2 & 11.5 & 0.42 & yes & no & no \\
+total & 168 & 120 & Hong Kong & 6.7 & 7.6--7.7 & 6.9--7.0 & 12.5--12.6 & 0.42 & yes & no & no \\
+total & 168 & 120 & Kaohsiung & 6.7 & 8.3 & 7.2 & 12.5 & 0.42 & yes & no & no \\
+total & per-leg & 60 & Hong Kong & 2.9--4.2 & 2.2--5.2 & 2.7--4.5 & 4.2--9.9 & 0.42 & yes & no & no \\
+total & per-leg & 60 & Kaohsiung & 4.2 & 6.0 & 4.7 & 10.1 & 0.42 & yes & no & no \\
+total & per-leg & 96 & Hong Kong & 4.4--5.7 & 3.6--6.8 & 4.2--6.0 & 5.9--11.6 & 0.42 & yes & some & no \\
+total & per-leg & 96 & Kaohsiung & 5.7 & 7.3 & 6.2 & 11.5 & 0.42 & yes & no & no \\
+total & per-leg & 120 & Hong Kong & 5.4--6.7 & 4.6--7.7 & 5.2--7.0 & 7.0--12.6 & 0.42 & yes & no & no \\
+total & per-leg & 120 & Kaohsiung & 6.7 & 8.3 & 7.2 & 12.5 & 0.42 & yes & no & no \\
+added & 168 & 60 & Hong Kong & 4.2--4.3 & 8.0--8.1 & 5.4 & 13.8 & 0.65--0.66 & no & no & yes \\
+added & 168 & 60 & Kaohsiung & 4.2 & 7.3 & 5.1 & 12.2 & 0.54 & no & no & yes \\
+added & 168 & 96 & Hong Kong & 5.7 & 7.6--7.7 & 6.2--6.3 & 11.8--11.9 & 0.50 & no & yes & no \\
+added & 168 & 96 & Kaohsiung & 5.7 & 7.6 & 6.2 & 11.5 & 0.44 & no & no & no \\
+added & 168 & 120 & Hong Kong & 6.7 & 8.0--8.1 & 7.1 & 12.6 & 0.46 & no & no & no \\
+added & 168 & 120 & Kaohsiung & 6.7 & 8.4 & 7.2 & 12.5 & 0.43 & no & no & no \\
+added & per-leg & 60 & Hong Kong & 2.9--4.3 & 2.9--8.1 & 2.9--5.4 & 4.5--13.8 & 0.65--0.66 & no & no & some \\
+added & per-leg & 60 & Kaohsiung & 4.2 & 7.3 & 5.1 & 12.2 & 0.54 & no & no & yes \\
+added & per-leg & 96 & Hong Kong & 4.4--5.7 & 3.9--7.7 & 4.2--6.3 & 6.0--11.9 & 0.50 & no & some & no \\
+added & per-leg & 96 & Kaohsiung & 5.7 & 7.6 & 6.2 & 11.5 & 0.44 & no & no & no \\
+added & per-leg & 120 & Hong Kong & 5.4--6.7 & 4.7--8.1 & 5.2--7.1 & 7.0--12.6 & 0.46 & no & no & no \\
+added & per-leg & 120 & Kaohsiung & 6.7 & 8.4 & 7.2 & 12.5 & 0.43 & no & no & no \\
+\end{longtable}
+\par\emph{Notes.} Share: the reported missed-sailing share is imposed as a total, or added to the misses caused by late feeders. Dwell columns are means by regime and over the mixture of regimes, and the 90th percentile of the mixture. Reported: total missed-sailing share 0.19--0.22 normal, 0.30--0.42 congested (Singapore, 2019--20, all cargo); mean transshipment dwell Hong Kong 5.7--6.7\,d, Kaohsiung 7.5--8.9\,d (2025--26, all boxes, regime not stated); pre-congestion $\leq5$\,d and congested about 8\,d. ``Share ok'': both shares within range ($\pm0.005$); ``Mean ok'': mixed mean within the hub's band; ``Regime ok'': normal $\leq5$\,d and congested 7--9\,d. Ranges are over the hub's routes. The buffers matching each hub's mean dwell (share as a total, 168\,h wait) are 101\,h (Hong Kong) and 145\,h (Kaohsiung), against a reported planned buffer of 48--72\,h. Modeled p95 dwell at these buffers: 16.5--19.4\,d; no statistic on the tail of dwell was found.
+}

@@ -1,0 +1,22 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Smallest transit budget (days of shelf life at 10\,$^\circ$C) at which an acceptable policy exists}
+\label{tab:budget}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{3}{c}{No origin missed sailings} & Origin miss probability 0.10, weekly \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-5}
+Corridor & $r=0.60$ & $r=0.73$ & $r=0.86$ & $r=0.73$ \\
+\midrule
+C1 Cat Lai--Shanghai & 9.8 & 12.3 & 14.8 & 17.6 \\
+C2 Cat Lai--Busan & 10.2 & 12.7 & 15.2 & 18.3 \\
+C3 Cat Lai--Tokyo & 9.7 & 12.1 & 14.6 & 17.7 \\
+C4 Hai Phong--Busan & 10.8 & 13.4 & 16.1 & 18.7 \\
+C5 Hai Phong--Tokyo & 11.7 & 14.6 & 17.6 & never$^{\dagger}$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} Fixed conditions: hub missed-sailing share imposed as a total (0.20 normal, 0.42 congested), buyer-fixed deadline (planned direct gate-to-gate transit + 72\,h), equal freight on all routes, 60\,h planned hub buffer, expected-shortfall (ES) target $\Gamma=24$\,SEH, breach limit $\beta=0.10$, on-time service 0.95, allowance in 12\,h steps up to 240\,h. Transit budget = quality limit in days of shelf life at the standard setpoint (10\,$^\circ$C); with a shelf life of 30\,d it equals $30-R$ days, where $R$ is the shelf life required on receipt in days. Model results, not field estimates. Without origin missed sailings the wait at the origin is irrelevant; the last column uses a common 168\,h wait at origin and hub and an origin miss probability of 0.10 in the normal and 0.21 in the congested regime. Mean of two independent populations (largest half-difference 0.12\,d). $^{\dagger}$ set by on-time service: no policy reaches 95\% service within the 240\,h allowance cap.\end{minipage}
+\end{table}

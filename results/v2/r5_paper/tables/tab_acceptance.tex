@@ -1,0 +1,37 @@
+\begin{table}[!ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Feasibility, least-cost policy and binding requirement as each acceptance requirement varies}
+\label{tab:acceptance}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & & & \multicolumn{3}{c}{Least-cost policy (share of cells)} & \multicolumn{3}{c}{Binds alone (share of unshippable)} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Requirement & Level & Shippable & direct 6\,$^\circ$C & direct 10\,$^\circ$C & transship. & ES & service & breach \\
+\midrule
+$\Gamma$ (SEH) & 12 & 0.320 & 0.254 & 0.066 & 0.000 & 0.299 & 0.020 & 0.000 \\
+ & 24 & 0.390 & 0.303 & 0.087 & 0.000 & 0.218 & 0.032 & 0.000 \\
+ & 36 & 0.444 & 0.346 & 0.098 & 0.000 & 0.142 & 0.041 & 0.000 \\
+ & 48 & 0.481 & 0.372 & 0.109 & 0.000 & 0.081 & 0.054 & 0.009 \\
+ & 72 & 0.514 & 0.393 & 0.121 & 0.000 & 0.019 & 0.067 & 0.072 \\
+$\beta$ & 0.05 & 0.383 & 0.296 & 0.087 & 0.000 & 0.042 & 0.031 & 0.012 \\
+ & 0.1 & 0.390 & 0.303 & 0.087 & 0.000 & 0.218 & 0.032 & 0.000 \\
+ & 0.15 & 0.390 & 0.303 & 0.087 & 0.000 & 0.321 & 0.032 & 0.000 \\
+ & 0.2 & 0.390 & 0.303 & 0.087 & 0.000 & 0.415 & 0.032 & 0.000 \\
+Service target & 0.9 & 0.408 & 0.320 & 0.087 & 0.000 & 0.249 & 0.004 & 0.000 \\
+ & 0.95 & 0.390 & 0.303 & 0.087 & 0.000 & 0.218 & 0.032 & 0.000 \\
+ & 0.97 & 0.364 & 0.277 & 0.087 & 0.000 & 0.160 & 0.073 & 0.000 \\
+Allowance cap (h) & 120 & 0.241 & 0.164 & 0.077 & 0.000 & 0.063 & 0.222 & 0.000 \\
+ & 240 & 0.390 & 0.303 & 0.087 & 0.000 & 0.218 & 0.032 & 0.000 \\
+ & 360 & 0.410 & 0.322 & 0.087 & 0.001 & 0.253 & 0.000 & 0.000 \\
+ & 480 & 0.410 & 0.322 & 0.087 & 0.001 & 0.253 & 0.000 & 0.000 \\
+Excess damage at full loss (SEH) & 6 & 0.390 & 0.307 & 0.084 & 0.000 & 0.218 & 0.032 & 0.000 \\
+ & 12 & 0.390 & 0.303 & 0.087 & 0.000 & 0.218 & 0.032 & 0.000 \\
+ & 24 & 0.390 & 0.294 & 0.096 & 0.000 & 0.218 & 0.032 & 0.000 \\
+ & 48 & 0.390 & 0.279 & 0.111 & 0.000 & 0.218 & 0.032 & 0.000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\scriptsize \emph{Notes.} One requirement at a time, the others at their reference values ($\Gamma=24$\,SEH, $\beta=0.10$, service 0.95, allowance cap 240\,h, full loss at 12\,SEH of excess damage); shares of the 4{,}900 corridor-cells of the map under the buyer-fixed deadline, equal freight, the hub share imposed as a total, and a 60\,h hub buffer. ES: expected shortfall of excess damage. A requirement binds alone if relaxing it alone would make a policy acceptable.\end{minipage}
+\end{table}

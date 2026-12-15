@@ -1,0 +1,11 @@
+Mode,h,po,Corridor,Kind_row,r,Cap,Deadline,Error,Job_Wall_s,Route,Kind,Cooling,Breach,ES,Allow_h,Steps_needed,Pass_service,Pass_es,Pass_breach,Acceptable,Cost,Deadline_h,Near,Acc_cost,Fails,Fail_type,Class
+calibrated_total,72,1.0,C3,policy,1.0,480.0,route_own,,75.39582894701743,C3-direct,direct,std,0.04812,26.85291503674756,132.0,11.0,True,False,True,False,4579.889864654152,348.0,True,,True,ES,marginal_fail
+calibrated_total,168,0.0,C2,policy,0.6,240.0,buyer,,67.0185624359874,C2-direct,direct,int,0.08565,26.983986494285496,72.0,6.0,True,False,True,False,4835.426270976192,365.9857142857143,True,,True,ES,marginal_fail
+calibrated_total,24,1.0,C5,policy,0.6,288.0,route_own,,63.66383182699792,C5-direct,direct,int,0.07182,26.23393786226744,168.0,14.0,True,False,True,False,5477.4729303090535,348.0,True,,True,ES,marginal_fail
+calibrated_total,72,0.5,C1,policy,0.95,432.0,route_own,,61.472784353012685,C1-direct,direct,int,0.04787,26.56605964729741,132.0,11.0,True,False,True,False,4682.210335846101,328.7285714285714,True,,True,ES,marginal_fail
+calibrated_total,48,1.0,C1,policy,0.86,384.0,buyer,,67.69163433701033,C1-direct,direct,int,0.0546,26.372022549278668,132.0,11.0,True,False,True,False,4809.633491207241,328.7285714285714,True,,True,ES,marginal_fail
+calibrated_total,48,0.5,C4,policy,0.73,336.0,buyer,,81.58515246200841,C4-direct,direct,int,0.06457,25.914805938853203,120.0,10.0,True,False,True,False,4986.684192633264,367.2,True,,True,ES,marginal_fail
+calibrated_total,168,0.25,C5,policy,0.73,432.0,route_own,,63.26005414000247,C5-direct,direct,int,0.03287,21.13708242621433,204.0,17.0,True,True,True,True,5153.597222533949,348.0,True,5153.597222533949,False,-,marginal_pass
+calibrated_total,120,0.5,C1,policy,0.95,528.0,buyer,,58.18387581402203,C1-direct,direct,std,0.03264,22.396907865089727,180.0,15.0,True,True,True,True,4649.570662905173,328.7285714285714,True,4649.570662905173,False,-,marginal_pass
+calibrated_total,48,0.25,C4,policy,0.73,336.0,route_own,,80.54693203000352,C4-direct,direct,int,0.05485,21.37033385433521,108.0,9.0,True,True,True,True,4695.780478329914,367.2,True,4695.780478329914,False,-,marginal_pass
+calibrated_total,72,0.5,C5,policy,0.73,384.0,route_own,,61.47308494098252,C5-direct,direct,int,0.04668,21.61322907290304,180.0,15.0,True,True,True,True,5176.665588333413,348.0,True,5176.665588333413,False,-,marginal_pass

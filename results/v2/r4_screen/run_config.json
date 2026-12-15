@@ -1,0 +1,181 @@
+{
+  "calibration_file": "data_v2/calibration.csv",
+  "calibration_sha256": "279c7106ca8a",
+  "base": {
+    "seed": 20261116,
+    "gate_seed": 7,
+    "margin": 0.955,
+    "product": "dragon_fruit",
+    "route_set": "all",
+    "n_truth": 100000,
+    "n_boot": 2000,
+    "replicate": 0,
+    "p_congested": 0.3,
+    "coupling": 1.0,
+    "wait_normal_sea": 7.4,
+    "wait_normal_nea": 6.2,
+    "wait_cong_hub": 48.0,
+    "wait_cong_other": 24.0,
+    "hub_wait_common": 0.8,
+    "origin_dwell_planned": 36.0,
+    "origin_dwell_floor": 24.0,
+    "origin_yard_sd": 7.3,
+    "hub_buffer": 60.0,
+    "mct": 24.0,
+    "hub_yard_sd": 6.0,
+    "headway": 168.0,
+    "max_missed": 2,
+    "roll_p_normal": 0.2,
+    "roll_p_congested": 0.42,
+    "extra_roll_normal": 0.2,
+    "extra_roll_congested": 0.35,
+    "roll_mode": "calibrated_total",
+    "metric_mode": "exogenous_roll",
+    "dest_dwell_planned": [
+      [
+        "BUS",
+        115.2
+      ],
+      [
+        "SHA",
+        81.6
+      ],
+      [
+        "TYO",
+        72.0
+      ]
+    ],
+    "dest_dwell_floor": 12.0,
+    "dest_sd_normal": 12.0,
+    "dest_extra_cong_mean": 48.0,
+    "sea_cv": 0.05,
+    "sea_floor_frac": 0.25,
+    "pareto_share": 0.0,
+    "pareto_alpha": 2.0,
+    "support_factor": 1.5,
+    "n_support": 5000,
+    "headway_rule": "per_leg_same",
+    "origin_headway": 168.0,
+    "origin_roll": true,
+    "origin_roll_p_normal": 0.1,
+    "origin_roll_p_congested": 0.21,
+    "hub_buffer_by_hub": [],
+    "ratio": 0.73,
+    "remaining": 14.0,
+    "shelf_life_days": 30.0,
+    "allow_max": 20,
+    "deadline_rule": "contract",
+    "deadline_slack_h": 72.0,
+    "deadline_percentile": 0.75,
+    "trigger_timing": "non_anticipative",
+    "hub_freight_delta_usd": 0.0
+  },
+  "declared_overrides": [
+    "roll_mode",
+    "headway_rule",
+    "headway",
+    "origin_headway",
+    "origin_roll_p_normal",
+    "origin_roll_p_congested",
+    "ratio",
+    "remaining",
+    "deadline_rule",
+    "hub_freight_delta_usd",
+    "gamma_h"
+  ],
+  "override_values": {
+    "delay.headway_rule": [
+      "fixed",
+      "per_leg_all"
+    ],
+    "dragon_fruit.ratio_kint_kstd": [
+      "0.6"
+    ],
+    "dragon_fruit.remaining_days_on_receipt": [
+      "10.0",
+      "16.0",
+      "18.0"
+    ],
+    "dragon_fruit.cap": [
+      "288.0",
+      "336.0",
+      "480.0"
+    ],
+    "econ.gamma_h": [
+      "36.0",
+      "48.0"
+    ],
+    "econ.deadline_rule": [
+      "route_own"
+    ],
+    "econ.hub_freight_delta_usd": [
+      "-300.0"
+    ],
+    "delay.headway": [
+      "24.0"
+    ],
+    "delay.origin_headway": [
+      "24.0"
+    ]
+  },
+  "n_jobs": 150,
+  "code": {
+    "git_head": "ee9ebabf0c741d4b65316f1824144bb449676513",
+    "src_v2_sha256": "e51ec456ce1352d6"
+  },
+  "python": "3.13.11",
+  "numpy": "2.4.2",
+  "pandas": "3.0.0",
+  "script": "run_v2_r4_screen.py",
+  "reps": 50,
+  "cells": [
+    {
+      "h": "leg_all",
+      "po": 0.5,
+      "Corridor": "C5",
+      "r": 0.6,
+      "Cap": 480.0,
+      "Deadline": "route_own",
+      "Freight_delta": -300.0,
+      "Gamma": 36.0,
+      "Class": "T",
+      "Policy": "C5-via-HKG int",
+      "Margin": 10000.0,
+      "True_breach": NaN,
+      "True_ES": NaN,
+      "True_service": NaN
+    },
+    {
+      "h": "168",
+      "po": 0.5,
+      "Corridor": "C5",
+      "r": 0.6,
+      "Cap": 336.0,
+      "Deadline": "buyer",
+      "Freight_delta": 0.0,
+      "Gamma": 48.0,
+      "Class": "S",
+      "Policy": "C5-direct int",
+      "Margin": 0.009129999999999971,
+      "True_breach": NaN,
+      "True_ES": NaN,
+      "True_service": 0.94087
+    },
+    {
+      "h": "24",
+      "po": 0.5,
+      "Corridor": "C2",
+      "r": 0.73,
+      "Cap": 288.0,
+      "Deadline": "buyer",
+      "Freight_delta": 0.0,
+      "Gamma": 48.0,
+      "Class": "B",
+      "Policy": "C2-direct int",
+      "Margin": 0.007709999999999995,
+      "True_breach": 0.10771,
+      "True_ES": 42.72132658636988,
+      "True_service": NaN
+    }
+  ]
+}

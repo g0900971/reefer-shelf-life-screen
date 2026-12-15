@@ -1,0 +1,34 @@
+Item,Value used,Source checked,Retrieved,Status,Evidence / note
+Pub.151 HCMC-Singapore / HCMC-Busan / HCMC-Hong Kong / HCMC-Tso-ying / HCMC-Yokohama,649 / 1999 / 917 / 1131 / 2419 (+10 Tokyo),NGA Pub.151 (2001) full text,yes,confirmed,Ho Chi Minh table entries match exactly
+Pub.151 Haiphong-Hong Kong / Haiphong-HCMC / Haiphong-Shanghai,477 / 802 / 1285,NGA Pub.151,yes,confirmed,477 via West Lamma Channel and Hainan Strait; 1285 via Pai-chieh Hsia
+Pub.151 Hong Kong-Busan / -Yokohama / -Tso-ying / -Shanghai / -Singapore,1144 / 1585 / 343 / 824 (831) / 1454,NGA Pub.151,yes,confirmed,Shanghai 824 in HK table and 831 in Shanghai table
+Pub.151 Singapore-Busan / -Yokohama / -Shanghai; HCMC-Shanghai; Busan-Shanghai,2502 / 2889 / 2207; 1679; 491,NGA Pub.151,yes,confirmed,HCMC-Shanghai via Bonham Strait
+CPPI 2023 arrival hours (normal-regime berthing lateness),SEA 7.4 h; NEA 6.2 h,World Bank CPPI 2023 Table 2.2,yes,confirmed,SEA <1500 and 1501-5000 TEU = 7.4; NEA 1501-5000 TEU = 6.2
+CPPI 2023 ranks,Cai Mep 7; Cat Lai 111; Haiphong 70; Shanghai 116; Tokyo 54,World Bank CPPI 2023,yes,confirmed,
+Codex pitahaya tolerance (breach limit mapping),10%,Codex CXS 237-2003,yes,confirmed,Class I and Class II quality tolerance 10% by number or weight (Extra 5%); mapping to P(Y>0) remains an assumption
+Codex banana,green state; free of damage caused by low temperatures,Codex CXS 205-1997,yes,confirmed,
+Dragon fruit storage life,10 C about 14 d; 5 C 17 d; MA bags 35 d at 10 C,Paull (2014) CTAHR F_N-28,yes,confirmed,
+Dragon fruit 6 C,good quality up to 4 weeks without chilling injury,Nguyen & Woolf (2016),yes,confirmed,abstract on journal site
+Freitas & Mitcham (2013) bibliographic details,Sci. Agric. 70(4) 257-262,Crossref metadata,yes,confirmed,
+Jedermann et al. (2014) banana green-life paper,Phil Trans R Soc A 372(2017) 20130303,Crossref metadata,yes,partly,bibliographic details confirmed; GP(T)=159.86 exp(-0.124T) and Q10 3.46 not re-read (full text not retrieved)
+Dragon fruit as a Vietnam reefer cargo,listed,ONE reefer brochure 2023,yes,confirmed,"Vietnam: Shrimp, Frozen Fish, Dragon Fruit"
+Maersk set-point change charge,USD 100 per container,Maersk advisory 3 May 2023,yes,confirmed,"USD 100.00 per reefer container, effective 1 May 2023 (sheet said 15 May for Vietnam)"
+Maersk Singapore reefer electricity,SGD 103 per day (40 ft) -> USD 80/day standard cooling,Maersk advisory 18 Sep 2023,yes,confirmed,SGD 69 (<=20 ft) and SGD 103 (>=40 ft) per day
+Drewry IACI composite (freight),USD 1518 per FEU,Hellenic Shipping News report of Drewry IACI,yes,confirmed,composite over all box types; not a reefer rate
+ONE JTi Cai Mep -> Tokyo,7 d,ONE East Asia-Japan Service 2026 (transit table),yes,confirmed,eastbound CMP->TYO 7
+ONE JVH Haiphong -> Tokyo,7 d,ONE East Asia-Japan Service 2026,yes,confirmed,northbound HPH->TYO 7
+ONE JVH Haiphong -> Kaohsiung,58.6 h (distance-derived),ONE East Asia-Japan Service 2026,yes,DISCREPANCY,published 2 d (48 h); rule 'prefer published transit' implies 48 h (C5 via Kaohsiung 10.6 h shorter)
+ONE JVH Kaohsiung -> Tokyo,115.7 h (searoute-derived),ONE East Asia-Japan Service 2026,yes,minor discrepancy,published 5 d (120 h) via Hakata on JVH
+ONE JTV3 Hong Kong -> Tokyo,5 d,ONE JTV3 (2018) key transit table,yes,confirmed,"published directly (HKG->TYO 5), not only derived; table also gives Cat Lai->Hong Kong 6 d on JTV3"
+ONE Hong Kong -> Pusan,5 d (median),ONE HK export schedule Jun 2026,yes,confirmed,"AX2 4 d, KC2 5 d, KCI 5 d, AX1 7 d; KCS Shekou->Pusan 6 d"
+Tokyo liner list (Cat Lai-Danang-HK loop; HPH-HK loops; Kaohsiung-Tokyo loops),documented services,Tokyo Bureau of Port and Harbor (2022),yes,confirmed,Interasia/Wan Hai Tokyo/Yokohama/Shanghai/HK/Cat Lai/Danang/HK/Shekou/Xiamen/Tokyo; HASCO and Evergreen HPH-HK; Kaohsiung appears in 29 loop lines
+Cogoport Busan import dwell (planned destination dwell),3.6 d (86.4 h),Cogoport port page KRPUS,yes,CAUTION,"Sep 2025-Feb 2026 range 3.6-5.4 d matches; 3.6 d is the minimum month, 40-month median 4.8 d; using 4.8 d raises std-cooling breach (C2 0.068->0.111, C4 0.101->0.152) while the selected 6 C policies still pass (0.007, 0.013)"
+Cogoport Shanghai import dwell,3.0 d (72 h),Cogoport port page CNSHA,yes,caution,range 3.0-7.8 d; 3.0 is the minimum; 40-month median 3.4 d
+Cogoport Tokyo import dwell,72 h (ASSUMED),Cogoport port page JPTYO,yes,caution,"recent 6.1-11.0 d, 41-month median 5.6 d (flagged suspect: may include empties)"
+Cogoport HK / Busan transshipment dwell (check only),HK 5.7-6.7 d; Busan 6.0-6.7 d,Cogoport,yes,confirmed,
+Ocean Insights rollover ratio,TOTAL missed-connection share 0.20 normal / 0.42 congested (calibrated),Seatrade Maritime News (2020),"yes (author, browser 2026-11-16)",confirmed; model recalibrated,"Author read both Seatrade articles: Singapore 19.2% (Sep 2019), 33.3% (Aug 2020), 30.2% (Sep 2020), 40% (Nov 2020), 42% (Dec 2020); Tanjung Pelepas 13.8% (Sep 2019); Ningbo-Zhoushan 30.1% and Jebel Ali 31.8% (Sep 2020). Ratios are TOTALS; model calibrates total P(M>=1) to 0.20 normal / 0.42 congested (observed peak) with a shared hub berthing queue (weight 0.8, assumed)."
+UNCTAD RMT 2025 median time in port (intermediate call allowance),0.8 d,UNCTAD RMT 2025 ch. IV,no (HTTP 403),UNVERIFIED,site blocks automated access; not circumvented
+Hapag-Lloyd Thailand reefer cut-off (origin dwell floor),24 h,Hapag-Lloyd local info,no (HTTP 403),UNVERIFIED,site blocks automated access
+Maersk commodity database (setpoints 8-10 C; 30-35 d; banana 13.3-13.9 C),as used,maersk.com commodity database,not attempted directly,UNVERIFIED,page is JavaScript-rendered; Paull (2014) independently supports 10 C and 35 d with MA bags
+Aggregator Haiphong-Busan transit,6 d,Fluent Cargo / Cogoport aggregators,not attempted,UNVERIFIED,"secondary source; ONE KCS gives Shekou-Pusan alone 6 d, so 6 d HPH-Busan is optimistic"
+Dragon fruit cargo value,USD 20k per FEU,Tridge price aggregator (derived),not attempted,UNVERIFIED (derived),low-reliability aggregator; treated as midpoint of a wide range

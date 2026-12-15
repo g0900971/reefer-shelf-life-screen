@@ -1,0 +1,4 @@
+cell_class,Runs,Rejected_at_screen,Selected,Selected_truly_fail,Selected_truly_pass,Selected_hub,False_approvals,Deployed_truly_pass,Rejected_at_confirmation_truly_pass,Deployed_any
+marginal_fail,300,292,8,8,0,0,"0/8 [0.000, 0.369]",n/a (no opportunity),0,"0/300 [0.000, 0.012]"
+marginal_pass,200,140,60,0,60,0,n/a (no opportunity),"28/60 [0.337, 0.600]",32,"28/200 [0.095, 0.196]"
+all,500,432,68,8,60,0,"0/8 [0.000, 0.369]","28/60 [0.337, 0.600]",32,"28/500 [0.038, 0.080]"

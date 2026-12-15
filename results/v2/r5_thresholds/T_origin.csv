@@ -1,0 +1,316 @@
+Corridor,h,r,Cap,Seed0,Setter0,Seed1,Setter1,Censored,Estimate,Knife_edge,Service_limited,P_Seed0,P_Seed1,P_Estimate
+C1,168.0,0.6,240.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C1,168.0,0.6,288.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C1,168.0,0.6,336.0,0.45,quality,0.45,quality,,0.45,False,False,0.09000000000000001,0.09000000000000001,0.09000000000000001
+C1,168.0,0.6,384.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,168.0,0.6,432.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,168.0,0.6,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,168.0,0.6,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,168.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,168.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,168.0,0.73,336.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C1,168.0,0.73,384.0,0.25,quality,0.25,quality,,0.25,False,False,0.05,0.05,0.05
+C1,168.0,0.73,432.0,0.55,quality,0.55,quality,,0.55,False,False,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,168.0,0.73,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,168.0,0.73,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,168.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,168.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,168.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,168.0,0.86,384.0,0.05,quality,0.05,quality,,0.05,False,False,0.010000000000000002,0.010000000000000002,0.010000000000000002
+C1,168.0,0.86,432.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C1,168.0,0.86,480.0,0.3,quality,0.3,quality,,0.3,False,False,0.06,0.06,0.06
+C1,168.0,0.86,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,48.0,0.6,240.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C1,48.0,0.6,288.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.6,336.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.6,384.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.6,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.6,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.6,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,48.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,48.0,0.73,336.0,1.65,quality,1.65,quality,,1.65,False,False,0.33,0.33,0.33
+C1,48.0,0.73,384.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.73,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.73,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.73,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,48.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,48.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,48.0,0.86,384.0,0.8,quality,0.8,quality,,0.8,False,False,0.16000000000000003,0.16000000000000003,0.16000000000000003
+C1,48.0,0.86,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.86,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,48.0,0.86,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C1,leg_same,0.6,240.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C1,leg_same,0.6,288.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C1,leg_same,0.6,336.0,0.45,quality,0.45,quality,,0.45,False,False,0.09000000000000001,0.09000000000000001,0.09000000000000001
+C1,leg_same,0.6,384.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,leg_same,0.6,432.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,leg_same,0.6,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,leg_same,0.6,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,leg_same,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,leg_same,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,leg_same,0.73,336.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C1,leg_same,0.73,384.0,0.25,quality,0.25,quality,,0.25,False,False,0.05,0.05,0.05
+C1,leg_same,0.73,432.0,0.55,quality,0.55,quality,,0.55,False,False,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,leg_same,0.73,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,leg_same,0.73,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C1,leg_same,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,leg_same,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,leg_same,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C1,leg_same,0.86,384.0,0.05,quality,0.05,quality,,0.05,False,False,0.010000000000000002,0.010000000000000002,0.010000000000000002
+C1,leg_same,0.86,432.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C1,leg_same,0.86,480.0,0.3,quality,0.3,quality,,0.3,False,False,0.06,0.06,0.06
+C1,leg_same,0.86,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,168.0,0.6,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,168.0,0.6,288.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C2,168.0,0.6,336.0,0.35,quality,0.35,quality,,0.35,False,False,0.06999999999999999,0.06999999999999999,0.06999999999999999
+C2,168.0,0.6,384.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,168.0,0.6,432.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,168.0,0.6,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,168.0,0.6,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,168.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,168.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,168.0,0.73,336.0,0.05,quality,0.05,quality,,0.05,False,False,0.010000000000000002,0.010000000000000002,0.010000000000000002
+C2,168.0,0.73,384.0,0.2,quality,0.2,quality,,0.2,False,False,0.04000000000000001,0.04000000000000001,0.04000000000000001
+C2,168.0,0.73,432.0,0.4,quality,0.4,quality,,0.4,False,False,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C2,168.0,0.73,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,168.0,0.73,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,168.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,168.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,168.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,168.0,0.86,384.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C2,168.0,0.86,432.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C2,168.0,0.86,480.0,0.25,quality,0.2,quality,,0.225,False,False,0.05,0.04000000000000001,0.045000000000000005
+C2,168.0,0.86,528.0,0.5,quality,0.5,quality,,0.5,False,False,0.1,0.1,0.1
+C2,48.0,0.6,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,48.0,0.6,288.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.6,336.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.6,384.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.6,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.6,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.6,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,48.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,48.0,0.73,336.0,1.1,quality,1.1,quality,,1.1,False,False,0.22000000000000003,0.22000000000000003,0.22000000000000003
+C2,48.0,0.73,384.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.73,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.73,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.73,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,48.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,48.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,48.0,0.86,384.0,0.45,quality,0.4,quality,,0.42500000000000004,False,False,0.09000000000000001,0.08000000000000002,0.08500000000000002
+C2,48.0,0.86,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.86,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,48.0,0.86,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C2,leg_same,0.6,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,leg_same,0.6,288.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C2,leg_same,0.6,336.0,0.35,quality,0.35,quality,,0.35,False,False,0.06999999999999999,0.06999999999999999,0.06999999999999999
+C2,leg_same,0.6,384.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,leg_same,0.6,432.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,leg_same,0.6,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,leg_same,0.6,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,leg_same,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,leg_same,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,leg_same,0.73,336.0,0.05,quality,0.05,quality,,0.05,False,False,0.010000000000000002,0.010000000000000002,0.010000000000000002
+C2,leg_same,0.73,384.0,0.2,quality,0.2,quality,,0.2,False,False,0.04000000000000001,0.04000000000000001,0.04000000000000001
+C2,leg_same,0.73,432.0,0.4,quality,0.4,quality,,0.4,False,False,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C2,leg_same,0.73,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,leg_same,0.73,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C2,leg_same,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,leg_same,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,leg_same,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C2,leg_same,0.86,384.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C2,leg_same,0.86,432.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C2,leg_same,0.86,480.0,0.25,quality,0.2,quality,,0.225,False,False,0.05,0.04000000000000001,0.045000000000000005
+C2,leg_same,0.86,528.0,0.5,quality,0.5,quality,,0.5,False,False,0.1,0.1,0.1
+C3,168.0,0.6,240.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C3,168.0,0.6,288.0,0.15,quality,0.2,quality,,0.175,False,False,0.03,0.04000000000000001,0.034999999999999996
+C3,168.0,0.6,336.0,0.45,quality,0.45,quality,,0.45,False,False,0.09000000000000001,0.09000000000000001,0.09000000000000001
+C3,168.0,0.6,384.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,168.0,0.6,432.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,168.0,0.6,480.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,168.0,0.6,528.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,168.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,168.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,168.0,0.73,336.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C3,168.0,0.73,384.0,0.25,quality,0.25,quality,,0.25,False,False,0.05,0.05,0.05
+C3,168.0,0.73,432.0,0.55,quality,0.55,quality,,0.55,False,False,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C3,168.0,0.73,480.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,168.0,0.73,528.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,168.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,168.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,168.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,168.0,0.86,384.0,0.05,quality,0.05,quality,,0.05,False,False,0.010000000000000002,0.010000000000000002,0.010000000000000002
+C3,168.0,0.86,432.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C3,168.0,0.86,480.0,0.3,quality,0.3,quality,,0.3,False,False,0.06,0.06,0.06
+C3,168.0,0.86,528.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,48.0,0.6,240.0,0.2,quality,0.2,quality,,0.2,False,False,0.04000000000000001,0.04000000000000001,0.04000000000000001
+C3,48.0,0.6,288.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.6,336.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.6,384.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.6,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.6,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.6,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,48.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,48.0,0.73,336.0,1.9,quality,1.9,quality,,1.9,False,False,0.38,0.38,0.38
+C3,48.0,0.73,384.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.73,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.73,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.73,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,48.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,48.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,48.0,0.86,384.0,0.95,quality,1.0,quality,,0.975,False,False,0.19,0.2,0.195
+C3,48.0,0.86,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.86,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,48.0,0.86,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C3,leg_same,0.6,240.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C3,leg_same,0.6,288.0,0.15,quality,0.2,quality,,0.175,False,False,0.03,0.04000000000000001,0.034999999999999996
+C3,leg_same,0.6,336.0,0.45,quality,0.45,quality,,0.45,False,False,0.09000000000000001,0.09000000000000001,0.09000000000000001
+C3,leg_same,0.6,384.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,leg_same,0.6,432.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,leg_same,0.6,480.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,leg_same,0.6,528.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,leg_same,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,leg_same,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,leg_same,0.73,336.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C3,leg_same,0.73,384.0,0.25,quality,0.25,quality,,0.25,False,False,0.05,0.05,0.05
+C3,leg_same,0.73,432.0,0.55,quality,0.55,quality,,0.55,False,False,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C3,leg_same,0.73,480.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,leg_same,0.73,528.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C3,leg_same,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,leg_same,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,leg_same,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C3,leg_same,0.86,384.0,0.05,quality,0.05,quality,,0.05,False,False,0.010000000000000002,0.010000000000000002,0.010000000000000002
+C3,leg_same,0.86,432.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C3,leg_same,0.86,480.0,0.3,quality,0.3,quality,,0.3,False,False,0.06,0.06,0.06
+C3,leg_same,0.86,528.0,0.55,service,0.6,service,,0.575,False,True,0.11000000000000001,0.12,0.11499999999999999
+C4,168.0,0.6,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,168.0,0.6,288.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C4,168.0,0.6,336.0,0.3,quality,0.3,quality,,0.3,False,False,0.06,0.06,0.06
+C4,168.0,0.6,384.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,168.0,0.6,432.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,168.0,0.6,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,168.0,0.6,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,168.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,168.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,168.0,0.73,336.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C4,168.0,0.73,384.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C4,168.0,0.73,432.0,0.35,quality,0.35,quality,,0.35,False,False,0.06999999999999999,0.06999999999999999,0.06999999999999999
+C4,168.0,0.73,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,168.0,0.73,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,168.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,168.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,168.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,168.0,0.86,384.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,168.0,0.86,432.0,0.05,quality,0.05,quality,,0.05,False,False,0.010000000000000002,0.010000000000000002,0.010000000000000002
+C4,168.0,0.86,480.0,0.2,quality,0.2,quality,,0.2,False,False,0.04000000000000001,0.04000000000000001,0.04000000000000001
+C4,168.0,0.86,528.0,0.4,quality,0.4,quality,,0.4,False,False,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C4,48.0,0.6,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,48.0,0.6,288.0,1.35,quality,1.35,quality,,1.35,False,False,0.27,0.27,0.27
+C4,48.0,0.6,336.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.6,384.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.6,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.6,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.6,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,48.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,48.0,0.73,336.0,0.35,quality,0.4,quality,,0.375,False,False,0.06999999999999999,0.08000000000000002,0.07500000000000001
+C4,48.0,0.73,384.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.73,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.73,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.73,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,48.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,48.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,48.0,0.86,384.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,48.0,0.86,432.0,1.45,quality,1.45,quality,,1.45,False,False,0.29,0.29,0.29
+C4,48.0,0.86,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,48.0,0.86,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C4,leg_same,0.6,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,leg_same,0.6,288.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C4,leg_same,0.6,336.0,0.3,quality,0.3,quality,,0.3,False,False,0.06,0.06,0.06
+C4,leg_same,0.6,384.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,leg_same,0.6,432.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,leg_same,0.6,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,leg_same,0.6,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,leg_same,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,leg_same,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,leg_same,0.73,336.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C4,leg_same,0.73,384.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C4,leg_same,0.73,432.0,0.35,quality,0.35,quality,,0.35,False,False,0.06999999999999999,0.06999999999999999,0.06999999999999999
+C4,leg_same,0.73,480.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,leg_same,0.73,528.0,0.55,service,0.55,service,,0.55,False,True,0.11000000000000001,0.11000000000000001,0.11000000000000001
+C4,leg_same,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,leg_same,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,leg_same,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,leg_same,0.86,384.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C4,leg_same,0.86,432.0,0.05,quality,0.05,quality,,0.05,False,False,0.010000000000000002,0.010000000000000002,0.010000000000000002
+C4,leg_same,0.86,480.0,0.2,quality,0.2,quality,,0.2,False,False,0.04000000000000001,0.04000000000000001,0.04000000000000001
+C4,leg_same,0.86,528.0,0.4,quality,0.4,quality,,0.4,False,False,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,168.0,0.6,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,168.0,0.6,288.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C5,168.0,0.6,336.0,0.2,quality,0.25,quality,,0.225,False,False,0.04000000000000001,0.05,0.045000000000000005
+C5,168.0,0.6,384.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,168.0,0.6,432.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,168.0,0.6,480.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,168.0,0.6,528.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,168.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,168.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,168.0,0.73,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,168.0,0.73,384.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C5,168.0,0.73,432.0,0.25,quality,0.3,quality,,0.275,False,False,0.05,0.06,0.05500000000000001
+C5,168.0,0.73,480.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,168.0,0.73,528.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,168.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,168.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,168.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,168.0,0.86,384.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,168.0,0.86,432.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C5,168.0,0.86,480.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C5,168.0,0.86,528.0,0.3,quality,0.3,quality,,0.3,False,False,0.06,0.06,0.06
+C5,48.0,0.6,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,48.0,0.6,288.0,0.2,quality,0.25,quality,,0.225,False,False,0.04000000000000001,0.05,0.045000000000000005
+C5,48.0,0.6,336.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,48.0,0.6,384.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,48.0,0.6,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,48.0,0.6,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,48.0,0.6,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,48.0,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,48.0,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,48.0,0.73,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,48.0,0.73,384.0,1.25,quality,1.25,quality,,1.25,False,False,0.25,0.25,0.25
+C5,48.0,0.73,432.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,48.0,0.73,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,48.0,0.73,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,48.0,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,48.0,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,48.0,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,48.0,0.86,384.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,48.0,0.86,432.0,0.25,quality,0.25,quality,,0.25,False,False,0.05,0.05,0.05
+C5,48.0,0.86,480.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,48.0,0.86,528.0,2.0,none (ceiling),2.0,none (ceiling),at_ceiling,2.0,False,False,0.4,0.4,0.4
+C5,leg_same,0.6,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,leg_same,0.6,288.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C5,leg_same,0.6,336.0,0.2,quality,0.25,quality,,0.225,False,False,0.04000000000000001,0.05,0.045000000000000005
+C5,leg_same,0.6,384.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,leg_same,0.6,432.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,leg_same,0.6,480.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,leg_same,0.6,528.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,leg_same,0.73,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,leg_same,0.73,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,leg_same,0.73,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,leg_same,0.73,384.0,0.1,quality,0.1,quality,,0.1,False,False,0.020000000000000004,0.020000000000000004,0.020000000000000004
+C5,leg_same,0.73,432.0,0.25,quality,0.3,quality,,0.275,False,False,0.05,0.06,0.05500000000000001
+C5,leg_same,0.73,480.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,leg_same,0.73,528.0,0.4,service,0.4,service,,0.4,False,True,0.08000000000000002,0.08000000000000002,0.08000000000000002
+C5,leg_same,0.86,240.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,leg_same,0.86,288.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,leg_same,0.86,336.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,leg_same,0.86,384.0,-inf,quality,-inf,quality,below_first,,False,False,-inf,-inf,
+C5,leg_same,0.86,432.0,0.0,quality,0.0,quality,,0.0,False,False,0.0,0.0,0.0
+C5,leg_same,0.86,480.0,0.15,quality,0.15,quality,,0.15,False,False,0.03,0.03,0.03
+C5,leg_same,0.86,528.0,0.3,quality,0.3,quality,,0.3,False,False,0.06,0.06,0.06

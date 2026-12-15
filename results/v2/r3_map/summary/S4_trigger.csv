@@ -1,0 +1,5 @@
+Deadline,Freight_delta,Miss_beats_constant,Only_trigger_feasible,Value_median,Value_max
+buyer,-300.0,0,0,,-528.2006130077007
+buyer,0.0,0,0,,-828.2006130077007
+route_own,-300.0,0,0,,-131.66384686260608
+route_own,0.0,0,0,,-304.71610519322303

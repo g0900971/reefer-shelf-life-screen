@@ -1,0 +1,27 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Candidate routes: planned transit, buyer-fixed deadline and documented weekly services per leg}
+\label{tab:routes}
+\begin{tabular}{llrrrp{4.6cm}}
+\toprule
+Corridor & Route & \multicolumn{2}{c}{Planned gate-to-gate} & Deadline $D$ (h) & Weekly services per leg (same carrier / all) \\
+ & & (h) & (d) & & \\
+\midrule
+C1 Cat Lai--Shanghai & direct & 257 & 10.7 & 329 & Cat Lai--Shanghai 1/1 \\
+ & via Hong Kong & 340 & 14.2 &  & Cat Lai--Hong Kong 1/1; Hong Kong--Shanghai 1/1 \\
+C2 Cat Lai--Busan & direct & 294 & 12.2 & 366 & Cat Lai--Busan 1/2 \\
+ & via Hong Kong & 416 & 17.3 &  & Cat Lai--Hong Kong 1/1; Hong Kong--Busan 4/4 \\
+C3 Cat Lai--Tokyo & direct & 276 & 11.5 & 348 & Cat Lai--Tokyo 1/1 \\
+ & via Hong Kong & 373 & 15.5 &  & Cat Lai--Hong Kong 1/1; Hong Kong--Tokyo 1/2 \\
+C4 Hai Phong--Busan & direct & 295 & 12.3 & 367 & Hai Phong--Busan 1/1 \\
+ & via Hong Kong & 384 & 16.0 &  & Hai Phong--Hong Kong 1/2; Hong Kong--Busan 4/4 \\
+C5 Hai Phong--Tokyo & direct & 276 & 11.5 & 348 & Hai Phong--Tokyo 1/1 \\
+ & via Hong Kong & 341 & 14.2 &  & Hai Phong--Hong Kong 1/2; Hong Kong--Tokyo 1/2 \\
+ & via Kaohsiung & 332 & 13.8 &  & Hai Phong--Kaohsiung 1/1; Kaohsiung--Tokyo 1/2 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} Planned transit = planned origin dwell (36\,h) + sailing (published transit, or distance at 14\,kn plus 19.2\,h per intermediate call) + planned hub buffer (60\,h) + planned destination dwell. The buyer-fixed deadline is the direct route's planned transit + 72\,h and applies to every route of the corridor. Service counts follow one rule (rotation documented 2022--2026, at most two intermediate calls, no backtracking, no other destination port in between, transit within 48\,h of the leg's); re-booking on another service is an assumption. Cat Lai--Busan: the two counted services have identical rotations and may be one shared loop.\end{minipage}
+\end{table}

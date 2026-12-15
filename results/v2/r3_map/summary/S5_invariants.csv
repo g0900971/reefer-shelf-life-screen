@@ -1,0 +1,13 @@
+Statement,Holds,Kind
+at r = 1 the 6 C and 10 C setpoints give the same breach on every route,True,by construction (z = r x hours)
+for direct routes the buyer-fixed and route-own deadlines coincide,True,by construction (buyer D = direct plan + slack)
+the rollover mode does not change any direct-route outcome,True,by construction (no hub)
+hub freight changes feasibility in no cell (it changes cost only),True,by construction
+"allowance never changes damage, breach or ES",True,by construction (allowance enters lateness only; r2 claim1 check: max |dz| = 0)
+feasibility is monotone (non-increasing) in po,True,result (0 violations)
+feasibility is monotone (non-increasing) in h,True,result (0 violations)
+feasibility is monotone (non-increasing) in r,True,result (0 violations)
+feasibility is monotone (non-decreasing) in Cap,True,result (0 violations)
+"whenever a transshipment policy is acceptable, a direct policy is too",False,result
+the least-cost acceptable policy is always direct,False,result
+the best transshipment breach exceeds the best direct breach,False,result

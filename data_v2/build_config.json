@@ -1,0 +1,84 @@
+{
+  "seed": 20261116,
+  "delay_params": {
+    "p_congested": 0.3,
+    "coupling": 1.0,
+    "wait_normal_sea": 7.4,
+    "wait_normal_nea": 6.2,
+    "wait_cong_hub": 48.0,
+    "wait_cong_other": 24.0,
+    "hub_wait_common": 0.8,
+    "origin_dwell_planned": 36.0,
+    "origin_dwell_floor": 24.0,
+    "origin_yard_sd": 7.3,
+    "hub_buffer": 60.0,
+    "mct": 24.0,
+    "hub_yard_sd": 6.0,
+    "headway": 168.0,
+    "max_missed": 2,
+    "roll_p_normal": 0.2,
+    "roll_p_congested": 0.42,
+    "extra_roll_normal": 0.2,
+    "extra_roll_congested": 0.35,
+    "roll_mode": "calibrated_total",
+    "metric_mode": "exogenous_roll",
+    "dest_dwell_planned": [
+      [
+        "BUS",
+        115.2
+      ],
+      [
+        "SHA",
+        81.6
+      ],
+      [
+        "TYO",
+        72.0
+      ]
+    ],
+    "dest_dwell_floor": 12.0,
+    "dest_sd_normal": 12.0,
+    "dest_extra_cong_mean": 48.0,
+    "sea_cv": 0.05,
+    "sea_floor_frac": 0.25,
+    "pareto_share": 0.0,
+    "pareto_alpha": 2.0,
+    "support_factor": 1.5,
+    "n_support": 5000,
+    "headway_rule": "per_leg_same",
+    "origin_headway": 168.0,
+    "origin_roll": true,
+    "origin_roll_p_normal": 0.1,
+    "origin_roll_p_congested": 0.21,
+    "hub_buffer_by_hub": []
+  },
+  "economics": {
+    "freight_usd": 1518.0,
+    "cool_std_per_day": 80.0,
+    "ambient_c": 30.0,
+    "setpoint_fee_usd": 100.0,
+    "allowance_step_h": 12.0,
+    "allowance_price_per_step": 100.0,
+    "allowance_max_steps": 20,
+    "y_ref_h": 12.0,
+    "gamma_h": 24.0,
+    "beta": 0.1,
+    "alpha": 0.9,
+    "service": 0.95,
+    "eps_service_h": 1.0,
+    "deadline_percentile": 0.75,
+    "deadline_rule": "contract",
+    "deadline_slack_h": 72.0,
+    "trigger_timing": "non_anticipative",
+    "hub_freight_delta_usd": 0.0,
+    "cost_premiums": [
+      0.05,
+      0.35,
+      0.65
+    ],
+    "cool_int_override": null
+  },
+  "python": "3.13.11",
+  "numpy": "2.4.2",
+  "pandas": "3.0.0"
+}

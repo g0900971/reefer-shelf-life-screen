@@ -1,0 +1,8 @@
+# Python 3.13; versions used to produce the reported results
+numpy==2.4.2
+pandas==3.0.0
+scipy==1.17.0
+matplotlib==3.10.8
+searoute==1.6.0
+pytest==9.0.2
+gurobipy==12.0.3        # needs a Gurobi licence; used only by the screen-replication scripts and two test files

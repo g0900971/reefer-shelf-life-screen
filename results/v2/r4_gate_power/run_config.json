@@ -1,0 +1,118 @@
+{
+  "calibration_file": "data_v2/calibration.csv",
+  "calibration_sha256": "279c7106ca8a",
+  "base": {
+    "seed": 20261116,
+    "gate_seed": 7,
+    "margin": 0.955,
+    "product": "dragon_fruit",
+    "route_set": "all",
+    "n_truth": 100000,
+    "n_boot": 2000,
+    "replicate": 0,
+    "p_congested": 0.3,
+    "coupling": 1.0,
+    "wait_normal_sea": 7.4,
+    "wait_normal_nea": 6.2,
+    "wait_cong_hub": 48.0,
+    "wait_cong_other": 24.0,
+    "hub_wait_common": 0.8,
+    "origin_dwell_planned": 36.0,
+    "origin_dwell_floor": 24.0,
+    "origin_yard_sd": 7.3,
+    "hub_buffer": 60.0,
+    "mct": 24.0,
+    "hub_yard_sd": 6.0,
+    "headway": 168.0,
+    "max_missed": 2,
+    "roll_p_normal": 0.2,
+    "roll_p_congested": 0.42,
+    "extra_roll_normal": 0.2,
+    "extra_roll_congested": 0.35,
+    "roll_mode": "calibrated_total",
+    "metric_mode": "exogenous_roll",
+    "dest_dwell_planned": [
+      [
+        "BUS",
+        115.2
+      ],
+      [
+        "SHA",
+        81.6
+      ],
+      [
+        "TYO",
+        72.0
+      ]
+    ],
+    "dest_dwell_floor": 12.0,
+    "dest_sd_normal": 12.0,
+    "dest_extra_cong_mean": 48.0,
+    "sea_cv": 0.05,
+    "sea_floor_frac": 0.25,
+    "pareto_share": 0.0,
+    "pareto_alpha": 2.0,
+    "support_factor": 1.5,
+    "n_support": 5000,
+    "headway_rule": "per_leg_same",
+    "origin_headway": 168.0,
+    "origin_roll": true,
+    "origin_roll_p_normal": 0.1,
+    "origin_roll_p_congested": 0.21,
+    "hub_buffer_by_hub": [],
+    "ratio": 0.73,
+    "remaining": 14.0,
+    "shelf_life_days": 30.0,
+    "allow_max": 20,
+    "deadline_rule": "contract",
+    "deadline_slack_h": 72.0,
+    "deadline_percentile": 0.75,
+    "trigger_timing": "non_anticipative",
+    "hub_freight_delta_usd": 0.0
+  },
+  "declared_overrides": [],
+  "override_values": {},
+  "n_jobs": 1,
+  "code": {
+    "git_head": "ee9ebabf0c741d4b65316f1824144bb449676513",
+    "src_v2_sha256": "e51ec456ce1352d6"
+  },
+  "python": "3.13.11",
+  "numpy": "2.4.2",
+  "pandas": "3.0.0",
+  "script": "run_v2_r4_gate_power.py",
+  "policy": "C2-direct int, calibration base",
+  "es_targets": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3
+  ],
+  "breach_targets": [
+    0.5,
+    0.75,
+    0.9,
+    1.0,
+    1.1,
+    1.25,
+    1.5
+  ],
+  "service_targets": [
+    0.93,
+    0.94,
+    0.95,
+    0.96,
+    0.97,
+    0.98
+  ],
+  "ns": [
+    250,
+    1000,
+    4000
+  ],
+  "reps": 200
+}

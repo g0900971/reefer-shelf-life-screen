@@ -1,0 +1,22 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Largest tolerable wait per missed sailing (hours) at a 16-day transit budget}
+\label{tab:wait}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Origin miss probability 0.05} & \multicolumn{3}{c}{Origin miss probability 0.10} & \multicolumn{3}{c}{Origin miss probability 0.20} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Corridor & $r=0.60$ & $r=0.73$ & $r=0.86$ & $r=0.60$ & $r=0.73$ & $r=0.86$ & $r=0.60$ & $r=0.73$ & $r=0.86$ \\
+\midrule
+C1 Cat Lai--Shanghai & 258 & 168 & 84 & 186$^{\dagger}$ & 132 & 60 & 132$^{\dagger}$ & 108 & 42 \\
+C2 Cat Lai--Busan & 243 & 153 & 63 & 195 & 120 & 42 & 144$^{\dagger}$ & 96 & 24 \\
+C3 Cat Lai--Tokyo & 255 & 171 & 87 & 207 & 132 & 66 & 144$^{\dagger}$ & 108 & 45 \\
+C4 Hai Phong--Busan & 234 & 138 & $<12$ & 183$^{\dagger}$ & 108 & $<12$ & 132$^{\dagger}$ & 78 & $<12$ \\
+C5 Hai Phong--Tokyo & 225 & 111 & $<12$ & 153$^{\dagger}$ & 78 & $<12$ & 102$^{\dagger}$ & 54 & $<12$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} Fixed conditions: hub missed-sailing share imposed as a total (0.20 normal, 0.42 congested), buyer-fixed deadline (planned direct gate-to-gate transit + 72\,h), equal freight on all routes, 60\,h planned hub buffer, expected-shortfall (ES) target $\Gamma=24$\,SEH, breach limit $\beta=0.10$, on-time service 0.95, allowance in 12\,h steps up to 240\,h. Transit budget = quality limit in days of shelf life at the standard setpoint (10\,$^\circ$C); with a shelf life of 30\,d it equals $30-R$ days, where $R$ is the shelf life required on receipt in days. Model results, not field estimates. The wait applies at origin and hub (one common value); the origin miss probability is that of the normal regime (2.1 times as large in the congested regime). Searched 12--336\,h in 6\,h steps ($\pm$3\,h); mean of two independent populations. A single weekly service corresponds to 168\,h. $^{\dagger}$ set by on-time service: no policy reaches 95\% service within the 240\,h allowance cap. Inequality signs mark values beyond the range searched.\end{minipage}
+\end{table}

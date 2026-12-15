@@ -1,0 +1,11 @@
+cell,cell_class,Reps,Deploy,Selected_truly_fail,False_approvals,FA_rate_given_failing,FA_CI95,Selected_truly_pass,Rejected_truly_pass,Reject_stage_screen,Reject_stage_confirmation,FR_stage_screen,FR_stage_confirmation,h,po,r,Cap,Deadline,Route,Cooling,Breach,ES
+marginal_fail_0_C3,marginal_fail,50,0,50,0,0.0,"[0.000, 0.071]",0,0,49,1,0,0,72,1.0,1.0,480.0,route_own,C3-direct,std,0.04812,26.85291503674756
+marginal_fail_1_C2,marginal_fail,50,0,50,0,0.0,"[0.000, 0.071]",0,0,48,2,0,0,168,0.0,0.6,240.0,buyer,C2-direct,int,0.08565,26.983986494285496
+marginal_fail_2_C5,marginal_fail,50,0,50,0,0.0,"[0.000, 0.071]",0,0,50,0,0,0,24,1.0,0.6,288.0,route_own,C5-direct,int,0.07182,26.23393786226744
+marginal_fail_3_C1,marginal_fail,50,0,50,0,0.0,"[0.000, 0.071]",0,0,49,1,0,0,72,0.5,0.95,432.0,route_own,C1-direct,int,0.04787,26.56605964729741
+marginal_fail_4_C1,marginal_fail,50,0,50,0,0.0,"[0.000, 0.071]",0,0,48,2,0,0,48,1.0,0.86,384.0,buyer,C1-direct,int,0.0546,26.372022549278668
+marginal_fail_5_C4,marginal_fail,50,0,50,0,0.0,"[0.000, 0.071]",0,0,48,2,0,0,48,0.5,0.73,336.0,buyer,C4-direct,int,0.06457,25.914805938853203
+marginal_pass_6_C5,marginal_pass,50,2,0,0,,"[nan, nan]",50,48,44,4,44,4,168,0.25,0.73,432.0,route_own,C5-direct,int,0.03287,21.13708242621433
+marginal_pass_7_C1,marginal_pass,50,21,0,0,,"[nan, nan]",50,29,13,16,13,16,120,0.5,0.95,528.0,buyer,C1-direct,std,0.03264,22.396907865089727
+marginal_pass_8_C4,marginal_pass,50,3,0,0,,"[nan, nan]",50,47,37,10,37,10,48,0.25,0.73,336.0,route_own,C4-direct,int,0.05485,21.37033385433521
+marginal_pass_9_C5,marginal_pass,50,2,0,0,,"[nan, nan]",50,48,46,2,46,2,72,0.5,0.73,384.0,route_own,C5-direct,int,0.04668,21.61322907290304

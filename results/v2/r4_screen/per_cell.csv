@@ -1,0 +1,5 @@
+cell,Runs,Rejected_at_screen,Selected,Selected_truly_fail,Selected_truly_pass,Selected_hub,False_approvals,Deployed_truly_pass,Rejected_at_confirmation_truly_pass,Deployed_any
+B_2_C2,50,50,0,0,0,0,n/a (no opportunity),n/a (no opportunity),0,"0/50 [0.000, 0.071]"
+S_1_C5,50,50,0,0,0,0,n/a (no opportunity),n/a (no opportunity),0,"0/50 [0.000, 0.071]"
+T_0_C5,50,29,21,0,21,21,n/a (no opportunity),"15/21 [0.478, 0.887]",6,"15/50 [0.179, 0.446]"
+all_new,150,129,21,0,21,21,n/a (no opportunity),"15/21 [0.478, 0.887]",6,"15/150 [0.057, 0.160]"

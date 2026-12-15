@@ -1,0 +1,25 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Corridor-cells in which a transshipment policy is acceptable / least-cost}
+\label{tab:routechoice}
+\begin{tabular}{llrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Equal freight} & \multicolumn{2}{c}{Transshipment \$300 cheaper} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Hub buffer (h) & Deadline & total & added & total & added \\
+\midrule
+60 & buyer-fixed & 230 / 0 & 131 / 0 & 230 / 0 & 131 / 0 \\
+ & route-own & 541 / 14 (14) & 434 / 4 (4) & 541 / 51 (16) & 434 / 31 (8) \\
+96 & buyer-fixed & 43 / 0 & 35 / 0 & 43 / 0 & 35 / 0 \\
+ & route-own & 435 / 8 (8) & 398 / 8 (8) & 435 / 31 (12) & 398 / 26 (10) \\
+120 & buyer-fixed & 8 / 0 & 0 / 0 & 8 / 0 & 0 / 0 \\
+ & route-own & 370 / 8 (8) & 362 / 8 (8) & 370 / 19 (9) & 362 / 19 (9) \\
+101/145 & buyer-fixed & 35 / 0 & 34 / 0 & 35 / 0 & 34 / 0 \\
+ & route-own & 419 / 8 (8) & 391 / 8 (8) & 419 / 27 (10) & 391 / 26 (10) \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} Each entry counts corridor-cells out of 4{,}900 (7 waits $\times$ 4 origin miss probabilities $\times$ 5 decay ratios $\times$ 7 budgets $\times$ 5 corridors), one population of 100{,}000 scenarios. ``total'': the reported missed-sailing share at the hub is imposed as a total; ``added'': the reported share is added to the misses caused by late feeders. Hub buffer 101/145: Hong Kong / Kaohsiung buffers that reproduce each hub's reported mean transshipment dwell. In brackets: least-cost transshipment cells that exist only under the all-carrier service count on the Hai Phong--Hong Kong feeder (an unverified cross-carrier re-booking). Other conditions as in Table~\ref{tab:budget}.\end{minipage}
+\end{table}

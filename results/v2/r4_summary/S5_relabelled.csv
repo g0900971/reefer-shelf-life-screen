@@ -1,0 +1,9 @@
+Statement,Kind
+"allowance never changes damage, breach or ES",structural (model identity)
+at r = 1 the 6 C and 10 C setpoints give identical damage,structural
+deadline rule does not affect direct routes,structural (buyer D = direct plan + slack)
+rollover mode does not affect direct routes,structural
+hub freight never changes feasibility,structural (cost only)
+"feasibility monotone in origin roll, wait, r (down) and cap (up)",structural (each acts monotonically on damage or elapsed time; 0 violations on the grid)
+miss-only trigger never least-cost,result (0 cells)
+transshipment never least-cost under the buyer-fixed deadline,"result (0 cells, all buffers)"

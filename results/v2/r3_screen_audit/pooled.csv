@@ -1,0 +1,4 @@
+cell_class,Reps,Deploy,Selected_truly_fail,False_approvals,FA_rate_given_failing,FA_CI95,Selected_truly_pass,Rejected_truly_pass,Reject_stage_screen,Reject_stage_confirmation,FR_stage_screen,FR_stage_confirmation
+marginal_fail,300,0,300,0,0.0,"[0.000, 0.012]",0,0,292,8,0,0
+marginal_pass,200,28,0,0,,"[nan, nan]",200,172,140,32,140,32
+all,500,28,300,0,0.0,"[0.000, 0.012]",200,172,432,40,140,32

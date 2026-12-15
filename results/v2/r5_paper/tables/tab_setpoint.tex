@@ -1,0 +1,22 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Smallest decay ratio $r$ at which 10\,$^\circ$C is the least-cost acceptable setpoint, and the allowance of the least-cost policy}
+\label{tab:setpoint}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{No origin missed sailings} & \multicolumn{4}{c}{Origin miss prob.\ 0.10, weekly} & Allowance (h) \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-10}
+Corridor & 16\,d & 18\,d & 20\,d & 22\,d & 16\,d & 18\,d & 20\,d & 22\,d & no misses, 16\,d \\
+\midrule
+C1 Cat Lai--Shanghai & never & 0.96 & 0.89 & $\leq 0.50$ & never & never & never & never & 96 \\
+C2 Cat Lai--Busan & never & never & 0.91 & $\leq 0.50$ & never & never & never & never & 72 \\
+C3 Cat Lai--Tokyo & never & 0.96 & 0.83/0.85$^{*}$ & $\leq 0.50$ & never & never & never & never & 72 \\
+C4 Hai Phong--Busan & never & never & 0.95 & 0.74/0.50$^{*}$ & never & never & never & never & 96 \\
+C5 Hai Phong--Tokyo & never & never & never & 0.95 & never & never & never & never & 144 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} Fixed conditions: hub missed-sailing share imposed as a total (0.20 normal, 0.42 congested), buyer-fixed deadline (planned direct gate-to-gate transit + 72\,h), equal freight on all routes, 60\,h planned hub buffer, expected-shortfall (ES) target $\Gamma=24$\,SEH, breach limit $\beta=0.10$, on-time service 0.95, allowance in 12\,h steps up to 240\,h. Transit budget = quality limit in days of shelf life at the standard setpoint (10\,$^\circ$C); with a shelf life of 30\,d it equals $30-R$ days, where $R$ is the shelf life required on receipt in days. Model results, not field estimates. Waits per leg from the same-carrier service counts, which give a week on every direct leg. Searched $r=0.50$--1.00 in steps of 0.01. ``never'': 10\,$^\circ$C is not the least-cost acceptable choice at any $r\leq 1$ (6\,$^\circ$C is, or no policy is acceptable). This is a cost comparison (cooling \$80 against \$96 per day, setpoint fee, spoilage loss, allowance price). Last column: allowance of the least-cost policy at $r=0.73$ and a 16-day budget without missed sailings at the origin; with an origin miss probability of 0.10 no policy is acceptable at 16 days, and at 18--22 days the least-cost allowance is 204--228\,h (supplementary Table~\ref{tab:setpoint_full}). $^{*}$ the two independent populations (100{,}000 scenarios each) disagree by more than one search step. Inequality signs mark values beyond the range searched.\end{minipage}
+\end{table}
