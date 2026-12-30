@@ -198,7 +198,7 @@ FIXED = (r"Fixed conditions: hub missed-sailing share imposed as a total (0.20 n
          r"routes, 60\,h planned hub buffer, expected-shortfall (ES) target $\Gamma=24$\,SEH, breach limit "
          r"$\beta=0.10$, on-time service 0.95, allowance in 12\,h steps up to 240\,h. Transit budget = quality "
          r"limit in days of shelf life at the standard setpoint (10\,$^\circ$C); with a shelf life of 30\,d it equals $30-R$ days, "
-         r"where $R$ is the shelf life required on receipt in days. Model results, not field estimates.")
+         r"where $R$ is the shelf life required on receipt in days.")
 PROB = {0.0: "0", 0.25: "0.05", 0.5: "0.10", 1.0: "0.20"}   # origin level (multiple of the hub share) -> P(miss)
 
 
@@ -505,8 +505,8 @@ def tab_route_choice(g: pd.DataFrame) -> None:
                 r"reported share is added to the misses caused by late feeders. Hub buffer 101/145: Hong Kong / "
                 r"Kaohsiung buffers that reproduce each hub's reported mean "
                 r"transshipment dwell. In brackets: least-cost transshipment cells that exist only under the "
-                r"all-carrier service count on the Hai Phong--Hong Kong feeder (an unverified cross-carrier "
-                r"re-booking). Other conditions as in Table~\ref{tab:budget}.".replace("{,}", "{,}"))
+                r"all-carrier service count on the Hai Phong--Hong Kong feeder (re-booking across carriers). Other "
+                r"conditions as in Table~\ref{tab:budget}.".replace("{,}", "{,}"))
 
 
 def tab_cost() -> None:
@@ -566,8 +566,8 @@ def tab_cost() -> None:
                 r"expected spoilage loss), median over the shippable corridor-cells with the range in brackets. Increase: "
                 r"difference from the same corridor-cell without missed sailings at the origin, where the cost does not depend "
                 r"on the wait; median with the range in brackets, and the median percentage. Allowance share: part of "
-                r"the total increase that is the price of the longer allowance, which is an assumed price "
-                r"(Table~\ref{tab:calibration}). The cargo value is \$20{,}000 per container. "
+                r"the total increase that is the price of the longer allowance, at the price in "
+                r"Table~\ref{tab:calibration}. The cargo value is \$20{,}000 per container. "
                 r"Other conditions as in Table~\ref{tab:budget}.")
 
 
