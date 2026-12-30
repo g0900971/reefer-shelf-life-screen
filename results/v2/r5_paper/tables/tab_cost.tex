@@ -1,0 +1,30 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Expected cost per container of the least-cost acceptable policy, and its increase with missed sailings at the origin}
+\label{tab:cost}
+\begin{tabular}{llrrrrr}
+\toprule
+ & & & & \multicolumn{3}{c}{Increase over no origin misses} \\
+\cmidrule(lr){5-7}
+Origin miss prob. & Wait (h) & Shippable corridor-cells & Cost (USD) & USD & \% & Allowance share (\%) \\
+\midrule
+0 & any & 98 & 3{,}621 (3{,}209--4{,}973) & -- & -- & -- \\
+0.05 & 48 & 93 & 3{,}733 (3{,}351--4{,}957) & 149 (116--292) & 4 & 61 \\
+ & 72 & 87 & 3{,}770 (3{,}500--4{,}870) & 263 (124--489) & 7 & 58 \\
+ & 120 & 72 & 4{,}008 (3{,}663--4{,}933) & 520 (341--872) & 14 & 56 \\
+ & 168 & 51 & 4{,}277 (3{,}882--5{,}154) & 748 (463--1{,}176) & 22 & 59 \\
+0.10 & 48 & 88 & 3{,}845 (3{,}494--4{,}887) & 285 (133--527) & 8 & 60 \\
+ & 72 & 82 & 3{,}992 (3{,}671--5{,}177) & 466 (349--879) & 13 & 60 \\
+ & 120 & 57 & 4{,}579 (4{,}204--5{,}513) & 1{,}001 (687--1{,}605) & 29 & 69 \\
+ & 168 & 29 & 4{,}885 (4{,}541--5{,}403) & 1{,}438 (1{,}223--2{,}041) & 44 & 73 \\
+0.20 & 48 & 83 & 3{,}996 (3{,}680--5{,}220) & 471 (365--889) & 14 & 59 \\
+ & 72 & 71 & 4{,}278 (3{,}919--5{,}377) & 764 (597--1{,}386) & 22 & 61 \\
+ & 120 & 37 & 4{,}845 (4{,}586--5{,}587) & 1{,}414 (1{,}163--2{,}133) & 42 & 70 \\
+ & 168 & 0 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} Reference slice of the map; each row covers 175 corridor-cells (5 corridors $\times$ 5 decay ratios $\times$ 7 budgets), one population of 100{,}000 scenarios. Cost: expected cost per forty-foot container of the least-cost acceptable policy (freight, reefer operation, setpoint-change fees, the price of the allowance, and expected spoilage loss), median over the shippable corridor-cells with the range in brackets. Increase: difference from the same corridor-cell without missed sailings at the origin, where the cost does not depend on the wait; median with the range in brackets, and the median percentage. Allowance share: part of the total increase that is the price of the longer allowance, which is an assumed price (Table~\ref{tab:calibration}). The cargo value is \$20{,}000 per container. Other conditions as in Table~\ref{tab:budget}.\end{minipage}
+\end{table}

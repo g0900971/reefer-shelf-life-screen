@@ -251,7 +251,11 @@ KEY_ROWS = [("delay.p_congested", "Share of congested regime", ""),
             ("econ.service", "On-time service target", ""),
             ("econ.allowance_max_steps", "Allowance cap", "h"),
             ("econ.deadline_slack_h", "Deadline slack over planned transit", "h"),
-            ("econ.freight_usd", "Freight per forty-foot container", "USD")]
+            ("econ.freight_usd", "Freight per forty-foot container", "USD"),
+            ("econ.cool_std_per_day", "Reefer operation at the standard setpoint", "USD/d"),
+            ("dragon_fruit.cool_int_per_day", "Reefer operation at the intensive setpoint", "USD/d"),
+            ("econ.setpoint_fee_usd", "Setpoint-change fee", "USD"),
+            ("econ.allowance_price_per_step", "Price of allowance per 12\\,h", "USD")]
 
 
 def tab_calibration(cal: pd.DataFrame) -> None:
@@ -503,6 +507,68 @@ def tab_route_choice(g: pd.DataFrame) -> None:
                 r"transshipment dwell. In brackets: least-cost transshipment cells that exist only under the "
                 r"all-carrier service count on the Hai Phong--Hong Kong feeder (an unverified cross-carrier "
                 r"re-booking). Other conditions as in Table~\ref{tab:budget}.".replace("{,}", "{,}"))
+
+
+def tab_cost() -> None:
+    """Expected cost per container of the least-cost acceptable policy, and its rise with missed sailings."""
+    c = pd.read_csv(R / "r4_map" / "cells.csv.gz", low_memory=False)
+    c["h"] = c.h.astype(str)
+    f = c[(c.Buffer == "B60") & (c.Mode == "calibrated_total") & (c.Deadline == "buyer") & (c.Freight_delta == 0)
+          & c.Feasible].copy()
+    cal = pd.read_csv(CALIBRATION_CSV, dtype=str, keep_default_na=False).set_index("Parameter").Value
+    step_h, step_usd = float(cal["econ.allowance_step_h"]), float(cal["econ.allowance_price_per_step"])
+    f["Allow_cost"] = f.Best_Allow_h / step_h * step_usd
+    key = ["Corridor", "r", "Cap"]
+    total = c[(c.Buffer == "B60") & (c.Mode == "calibrated_total") & (c.Deadline == "buyer") & (c.Freight_delta == 0)
+              & (c.po == 0) & (c.h == "168")].shape[0]
+    base = f[(f.po == 0) & (f.h == "168")][key + ["Best_Cost", "Allow_cost"]]
+
+    def usd(v: float) -> str:
+        return f"{v:,.0f}".replace(",", "{,}")
+
+    def rng(s) -> str:
+        return f"{usd(s.median())} ({usd(s.min())}--{usd(s.max())})"
+
+    rows = [["0", "any", str(len(base)), rng(base.Best_Cost), "--", "--", "--"]]
+    recs = [dict(po=0.0, h="any", n=len(base), cost_median=base.Best_Cost.median())]
+    for po in (0.25, 0.5, 1.0):
+        first = True
+        for h in ("48", "72", "120", "168"):
+            a = f[(f.po == po) & (f.h == h)]
+            m = a.merge(base, on=key, suffixes=("", "_0"))
+            assert len(m) == len(a), "a cell shippable with origin misses must be shippable without them"
+            if not len(a):
+                rows.append([pom(po) if first else "", h, "0", "--", "--", "--", "--"])
+            else:
+                d, da = m.Best_Cost - m.Best_Cost_0, m.Allow_cost - m.Allow_cost_0
+                rows.append([pom(po) if first else "", h, str(len(a)), rng(a.Best_Cost), rng(d),
+                             f"{100 * (d / m.Best_Cost_0).median():.0f}", f"{100 * da.sum() / d.sum():.0f}"])
+                recs.append(dict(po=float(pom(po)), h=h, n=len(a), cost_median=a.Best_Cost.median(),
+                                 increase_median=d.median(), increase_min=d.min(), increase_max=d.max(),
+                                 increase_pct_median=100 * (d / m.Best_Cost_0).median(),
+                                 allowance_share_pct=100 * da.sum() / d.sum()))
+            first = False
+    for po in (0.25, 0.5, 1.0):   # value of re-booking within 48 h instead of weekly, same cell
+        m = f[(f.po == po) & (f.h == "168")].merge(f[(f.po == po) & (f.h == "48")], on=key, suffixes=("", "_48"))
+        if len(m):
+            d = m.Best_Cost - m.Best_Cost_48
+            recs.append(dict(po=float(pom(po)), h="168 minus 48", n=len(m), increase_median=d.median(),
+                             increase_min=d.min(), increase_max=d.max()))
+    pd.DataFrame(recs).to_csv(OUT / "cost_summary.csv", index=False)
+    table_float("tab_cost", "tab:cost", "Expected cost per container of the least-cost acceptable policy, and its "
+                "increase with missed sailings at the origin", "llrrrrr",
+                [r" & & & & \multicolumn{3}{c}{Increase over no origin misses} \\", r"\cmidrule(lr){5-7}",
+                 r"Origin miss prob. & Wait (h) & Shippable corridor-cells & Cost (USD) & USD & \% & Allowance share (\%) \\"],
+                rows,
+                rf"Reference slice of the map; each row covers {total} corridor-cells (5 corridors $\times$ 5 decay ratios $\times$ 7 budgets), one "
+                r"population of 100{,}000 scenarios. Cost: expected cost per forty-foot container of the least-cost "
+                r"acceptable policy (freight, reefer operation, setpoint-change fees, the price of the allowance, and "
+                r"expected spoilage loss), median over the shippable corridor-cells with the range in brackets. Increase: "
+                r"difference from the same corridor-cell without missed sailings at the origin, where the cost does not depend "
+                r"on the wait; median with the range in brackets, and the median percentage. Allowance share: part of "
+                r"the total increase that is the price of the longer allowance, which is an assumed price "
+                r"(Table~\ref{tab:calibration}). The cargo value is \$20{,}000 per container. "
+                r"Other conditions as in Table~\ref{tab:budget}.")
 
 
 def tab_gate(pw: pd.DataFrame) -> None:
@@ -1002,7 +1068,7 @@ def main() -> None:
     tab_routes(); tab_calibration(cal); tab_budget(tc); tab_budget(tc, full=True)
     tab_wait(tw); tab_wait_full(tw); tab_origin(to); tab_origin(to, full=True)
     tab_setpoint(td); tab_setpoint(td, full=True)
-    g = route_counts(); tab_route_choice(g); tab_gate(pw); tab_screen(st)
+    g = route_counts(); tab_route_choice(g); tab_cost(); tab_gate(pw); tab_screen(st)
     tab_calibration_full(cal); tab_legs(); tab_dwell(); tab_importance(); tab_acceptance()
     fig1(); fig2(tw); fig3(scan, td); fig4(g); fig5(pw)
     (OUT / "run_config.json").write_text(json.dumps(dict(

@@ -2,7 +2,7 @@
   "script": "run_v2_r5_paper.py",
   "calibration_sha256": "279c7106ca8a",
   "code": {
-    "git_head": "cc9c7bda62438b6af11acea2bc2996707173b77a",
+    "git_head": "42e09a25391f18a925760c14a84242d38de09039",
     "src_v2_sha256": "e82e73dc6710397c"
   },
   "inputs": [

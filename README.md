@@ -61,10 +61,11 @@ Job caches and console logs are not included; every script recomputes what it ne
 | Table 4 | `tables/tab_budget.tex` | `r5_thresholds/T_cap.csv` |
 | Table 5, Figure 2 | `tables/tab_wait.tex`, `figures/fig2_wait` | `r5_thresholds/T_wait.csv` |
 | Table 6 | `tables/tab_origin.tex` | `r5_thresholds/T_origin.csv` |
-| Table 7, Figure 3 | `tables/tab_setpoint.tex`, `figures/fig3_setpoint` | `r5_thresholds/T_rstd.csv`, `scan_rows.csv.gz` |
-| Table 8, Figure 4 | `tables/tab_route_choice.tex`, `figures/fig4_route` | `r4_map/cells.csv.gz`, `r5_map_exo/cells.csv.gz` |
-| Table 9, Figure 5 | `tables/tab_gate.tex`, `figures/fig5_gate` | `r5_gate_power/power.csv` |
-| Table 10 | `tables/tab_screen.tex` | `r5_screen/table.csv` |
+| Table 7 | `tables/tab_cost.tex` (figures in `cost_summary.csv`) | `r4_map/cells.csv.gz`, `data_v2/calibration.csv` |
+| Table 8, Figure 3 | `tables/tab_setpoint.tex`, `figures/fig3_setpoint` | `r5_thresholds/T_rstd.csv`, `scan_rows.csv.gz` |
+| Table 9, Figure 4 | `tables/tab_route_choice.tex`, `figures/fig4_route` | `r4_map/cells.csv.gz`, `r5_map_exo/cells.csv.gz` |
+| Table 10, Figure 5 | `tables/tab_gate.tex`, `figures/fig5_gate` | `r5_gate_power/power.csv` |
+| Table 11 | `tables/tab_screen.tex` | `r5_screen/table.csv` |
 | Figure 1 | `figures/fig1_two_clocks` | the instance (no result file) |
 | Table S1 | `tables/tab_legs.tex` | `src/v2/network.py` |
 | Table S2 | `tables/tab_calibration_full.tex` | `data_v2/calibration.csv` |
