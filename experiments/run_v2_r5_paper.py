@@ -558,14 +558,15 @@ def tab_cost() -> None:
     table_float("tab_cost", "tab:cost", "Expected cost per container of the least-cost acceptable policy, and its "
                 "increase with missed sailings at the origin", "llrrrrr",
                 [r" & & & & \multicolumn{3}{c}{Increase over no origin misses} \\", r"\cmidrule(lr){5-7}",
-                 r"Origin miss prob. & Wait (h) & Shippable corridor-cells & Cost (USD) & USD & \% & Allowance share (\%) \\"],
+                 r"Miss prob. & Wait (h) & Shippable & Cost (USD) & USD & \% & Allowance (\%) \\"],
                 rows,
                 rf"Reference slice of the map; each row covers {total} corridor-cells (5 corridors $\times$ 5 decay ratios $\times$ 7 budgets), one "
-                r"population of 100{,}000 scenarios. Cost: expected cost per forty-foot container of the least-cost "
+                r"population of 100{,}000 scenarios. Miss prob.: origin miss probability in the normal regime. "
+                r"Shippable: number of shippable corridor-cells. Cost: expected cost per forty-foot container of the least-cost "
                 r"acceptable policy (freight, reefer operation, setpoint-change fees, the price of the allowance, and "
                 r"expected spoilage loss), median over the shippable corridor-cells with the range in brackets. Increase: "
                 r"difference from the same corridor-cell without missed sailings at the origin, where the cost does not depend "
-                r"on the wait; median with the range in brackets, and the median percentage. Allowance share: part of "
+                r"on the wait; median with the range in brackets, and the median percentage. Allowance: part of "
                 r"the total increase that is the price of the longer allowance, at the price in "
                 r"Table~\ref{tab:calibration}. The cargo value is \$20{,}000 per container. "
                 r"Other conditions as in Table~\ref{tab:budget}.")

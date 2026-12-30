@@ -8,7 +8,7 @@
 \toprule
  & & & & \multicolumn{3}{c}{Increase over no origin misses} \\
 \cmidrule(lr){5-7}
-Origin miss prob. & Wait (h) & Shippable corridor-cells & Cost (USD) & USD & \% & Allowance share (\%) \\
+Miss prob. & Wait (h) & Shippable & Cost (USD) & USD & \% & Allowance (\%) \\
 \midrule
 0 & any & 98 & 3{,}621 (3{,}209--4{,}973) & -- & -- & -- \\
 0.05 & 48 & 93 & 3{,}733 (3{,}351--4{,}957) & 149 (116--292) & 4 & 61 \\
@@ -26,5 +26,5 @@ Origin miss prob. & Wait (h) & Shippable corridor-cells & Cost (USD) & USD & \% 
 \bottomrule
 \end{tabular}
 \par\smallskip
-\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} Reference slice of the map; each row covers 175 corridor-cells (5 corridors $\times$ 5 decay ratios $\times$ 7 budgets), one population of 100{,}000 scenarios. Cost: expected cost per forty-foot container of the least-cost acceptable policy (freight, reefer operation, setpoint-change fees, the price of the allowance, and expected spoilage loss), median over the shippable corridor-cells with the range in brackets. Increase: difference from the same corridor-cell without missed sailings at the origin, where the cost does not depend on the wait; median with the range in brackets, and the median percentage. Allowance share: part of the total increase that is the price of the longer allowance, at the price in Table~\ref{tab:calibration}. The cargo value is \$20{,}000 per container. Other conditions as in Table~\ref{tab:budget}.\end{minipage}
+\begin{minipage}{0.95\linewidth}\footnotesize \emph{Notes.} Reference slice of the map; each row covers 175 corridor-cells (5 corridors $\times$ 5 decay ratios $\times$ 7 budgets), one population of 100{,}000 scenarios. Miss prob.: origin miss probability in the normal regime. Shippable: number of shippable corridor-cells. Cost: expected cost per forty-foot container of the least-cost acceptable policy (freight, reefer operation, setpoint-change fees, the price of the allowance, and expected spoilage loss), median over the shippable corridor-cells with the range in brackets. Increase: difference from the same corridor-cell without missed sailings at the origin, where the cost does not depend on the wait; median with the range in brackets, and the median percentage. Allowance: part of the total increase that is the price of the longer allowance, at the price in Table~\ref{tab:calibration}. The cargo value is \$20{,}000 per container. Other conditions as in Table~\ref{tab:budget}.\end{minipage}
 \end{table}
