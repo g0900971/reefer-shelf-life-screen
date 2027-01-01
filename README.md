@@ -32,7 +32,7 @@ src/v2/              model code
                        benchmark that the paper does not report, and are included because
                        shortlist.py imports two helper functions from pipeline.py
 experiments/         one script per experiment (see the tables below)
-tests/               test suite (pytest)
+tests/               test suite (pytest); test_v2_propositions.py checks Propositions 1-5 numerically
 sourcing_notes/      desk-research notes giving the primary reference for every sourced value;
                      the calibration table cites them by line
 data_v2/             instance tables: routes, stage times, distances, calibration, source checks
@@ -56,23 +56,24 @@ Job caches and console logs are not included; every script recomputes what it ne
 
 | Paper item | File in `results/v2/r5_paper/` | Read from |
 |---|---|---|
-| Table 2 | `tables/tab_calibration.tex` | `data_v2/calibration.csv` |
-| Table 3 | `tables/tab_routes.tex` | `src/v2/network.py`, `src/v2/routes.py` |
-| Table 4 | `tables/tab_budget.tex` | `r5_thresholds/T_cap.csv` |
-| Table 5, Figure 2 | `tables/tab_wait.tex`, `figures/fig2_wait` | `r5_thresholds/T_wait.csv` |
-| Table 6 | `tables/tab_origin.tex` | `r5_thresholds/T_origin.csv` |
-| Table 7 | `tables/tab_cost.tex` (figures in `cost_summary.csv`) | `r4_map/cells.csv.gz`, `data_v2/calibration.csv` |
-| Table 8, Figure 3 | `tables/tab_setpoint.tex`, `figures/fig3_setpoint` | `r5_thresholds/T_rstd.csv`, `scan_rows.csv.gz` |
-| Table 9, Figure 4 | `tables/tab_route_choice.tex`, `figures/fig4_route` | `r4_map/cells.csv.gz`, `r5_map_exo/cells.csv.gz` |
-| Table 10, Figure 5 | `tables/tab_gate.tex`, `figures/fig5_gate` | `r5_gate_power/power.csv` |
-| Table 11 | `tables/tab_screen.tex` | `r5_screen/table.csv` |
+| Table 2 | `tables/tab_budget.tex` | `r5_thresholds/T_cap.csv` |
+| Table 3, Figure 3 | `tables/tab_wait.tex`, `figures/fig2_wait` | `r5_thresholds/T_wait.csv` |
+| Table 4 | `tables/tab_origin.tex` | `r5_thresholds/T_origin.csv` |
+| Table 5 | `tables/tab_cost.tex` (figures in `cost_summary.csv`) | `r4_map/cells.csv.gz`, `data_v2/calibration.csv` |
+| Table 6, Figure 4 | `tables/tab_setpoint.tex`, `figures/fig3_setpoint` | `r5_thresholds/T_rstd.csv`, `scan_rows.csv.gz` |
+| Table 7, Figure S1 | `tables/tab_route_choice.tex`, `figures/fig4_route` | `r4_map/cells.csv.gz`, `r5_map_exo/cells.csv.gz` |
+| Figure 5, Table S12 | `figures/fig5_gate`, `tables/tab_gate.tex` | `r5_gate_power/power.csv` |
+| Table S13 | `tables/tab_screen.tex` | `r5_screen/table.csv` |
 | Figure 1 | `figures/fig1_two_clocks` | the instance (no result file) |
+| Figure 2 and the numbers quoted with Propositions 1, 2, 4 and 5 | `figures/fig6_properties`, `properties_illustration.json` | the instance (no result file) |
 | Table S1 | `tables/tab_legs.tex` | `src/v2/network.py` |
-| Table S2 | `tables/tab_calibration_full.tex` | `data_v2/calibration.csv` |
-| Table S3 | `tables/tab_dwell.tex` | `r3_dwell/dwell_grid.csv`, `r4_dwell/*.csv` |
-| Tables S4-S7 | `tables/tab_{budget,wait,origin,setpoint}_full.tex` | `r5_thresholds/` |
-| Table S8 | `tables/tab_importance.tex` | `r4_summary/item3_grid_dependence.csv` |
-| Table S9 | `tables/tab_acceptance.tex` | `r4_summary/item2_acceptance_oat.csv` |
+| Table S2 | `tables/tab_routes.tex` | `src/v2/network.py`, `src/v2/routes.py` |
+| Table S3 | `tables/tab_calibration.tex` | `data_v2/calibration.csv` |
+| Table S4 | `tables/tab_calibration_full.tex` | `data_v2/calibration.csv` |
+| Table S5 | `tables/tab_dwell.tex` | `r3_dwell/dwell_grid.csv`, `r4_dwell/*.csv` |
+| Tables S6-S9 | `tables/tab_{budget,wait,origin,setpoint}_full.tex` | `r5_thresholds/` |
+| Table S10 | `tables/tab_importance.tex` | `r4_summary/item3_grid_dependence.csv` |
+| Table S11 | `tables/tab_acceptance.tex` | `r4_summary/item2_acceptance_oat.csv` |
 
 Table 1 (notation) is written by hand in the manuscript.
 

@@ -1,0 +1,40 @@
+{
+  "no origin misses": {
+    "breach": 0.02731,
+    "es": 11.031111109976038,
+    "ontime_0": 0.75168,
+    "ontime_max": 0.99092,
+    "a_star_h": 144.0,
+    "a_star_price": 1200.0
+  },
+  "1 in 10 misses a weekly sailing": {
+    "breach": 0.089155,
+    "es": 73.17671911220351,
+    "ontime_0": 0.67055,
+    "ontime_max": 0.941025,
+    "a_star_h": null,
+    "a_star_price": null
+  },
+  "hub": {
+    "buffer_h": 60.0,
+    "connection_h": 24.0,
+    "free_lateness_h": 36.0
+  },
+  "trigger": {
+    "route": "C5-via-KHH",
+    "transit_days": 18.999558516204775,
+    "standard_days": 14.054249843770144,
+    "energy_saving": 224.8679975003223,
+    "fee": 26.632,
+    "added_spoilage": 4503.631005478301,
+    "cost_difference": 4305.395007977979,
+    "usd_per_excess_seh": 1666.6666666666667,
+    "saving_per_day": 16.0,
+    "days_of_saving_per_excess_seh": 104.16666666666667
+  },
+  "confirmation_n1000": {
+    "0.94": 0.0012132250177556382,
+    "0.945": 0.008401520229156913,
+    "0.9499": 0.042079844824909854
+  }
+}

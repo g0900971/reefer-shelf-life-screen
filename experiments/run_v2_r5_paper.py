@@ -271,8 +271,8 @@ def tab_calibration(cal: pd.DataFrame) -> None:
     rows = [[t, val(p), u] for p, t, u in KEY_ROWS]
     table_float("tab_calibration", "tab:calibration", "Parameters that drive the results", "lll",
                 [r"Parameter & Value & Unit \\"], rows,
-                r"The source or basis of every value is given in the supplement "
-                r"(Table~\ref{tab:calibration_full}). The allowance is set in 12\,h steps. "
+                r"The source or basis of every value is given in "
+                r"Table~\ref{tab:calibration_full}. The allowance is set in 12\,h steps. "
                 r"The origin missed-sailing probability and the wait rule are varied in every threshold table.")
 
 
@@ -568,7 +568,7 @@ def tab_cost() -> None:
                 r"difference from the same corridor-cell without missed sailings at the origin, where the cost does not depend "
                 r"on the wait; median with the range in brackets, and the median percentage. Allowance: part of "
                 r"the total increase that is the price of the longer allowance, at the price in "
-                r"Table~\ref{tab:calibration}. The cargo value is \$20{,}000 per container. "
+                r"supplementary Table~\ref{tab:calibration}. The cargo value is \$20{,}000 per container. "
                 r"Other conditions as in Table~\ref{tab:budget}.")
 
 
@@ -786,20 +786,19 @@ def cal_rows(cal: pd.DataFrame) -> pd.DataFrame:
 
 def tab_calibration_full(cal: pd.DataFrame) -> None:
     cal = cal_rows(cal)
-    rows = [[cal_label(p), cal_value(p, v), "assumed" if a == "True" else "sourced",
+    rows = [[cal_label(p), cal_value(p, v),
              brk(esc(BASIS[p] if p in BASIS else clean_source(s)))
              or ("documented rotation" if p.endswith("intermediate_calls") else "")]
             for p, v, a, s in zip(cal.Parameter, cal.Value, cal.Assumed, cal.Source)]
     for r in rows:
-        r[3] = r[3].replace("region (CPPI grouping) | role | approximate terminal position",
+        r[2] = r[2].replace("region (CPPI grouping) | role | approximate terminal position",
                             "region as grouped in the port performance index; approximate terminal position")
     (OUT / "calibration_counts.json").write_text(json.dumps(dict(
         rows=len(rows), assumed=int((cal.Assumed == "True").sum()))))
     longtable("tab_calibration_full", "tab:calibration_full", "Calibration parameters of the instance",
-              "p{4.4cm}p{2.9cm}p{1.0cm}p{8.4cm}",
-              [r"Parameter & Value & Status & Source or basis \\"], rows,
-              r"``Assumed'': a modeling choice, an unverified or secondary source, or a value derived from a "
-              r"source (midpoint, conversion, transfer). Leg and port rows list the network geometry and service "
+              "p{4.4cm}p{2.9cm}p{9.6cm}",
+              [r"Parameter & Value & Source or basis \\"], rows,
+              r"Leg and port rows list the network geometry and service "
               r"counts. SEH: standard-equivalent hours; FEU: forty-foot container; CPPI: Container Port Performance "
               r"Index. Carrier and service names (for example ONE JVH) are those of the published schedules. "
               r"Port codes in the basis column: HPH Hai Phong, CMP Cai Mep, LCH Laem Chabang, HK Hong Kong, KHH "
@@ -1057,6 +1056,88 @@ def fig5(pw: pd.DataFrame) -> None:
     save(fig, "fig5_gate")
 
 
+def fig6() -> None:
+    """Illustration of the structural properties on Hai Phong--Tokyo (C5) at the reference settings.
+
+    Also writes properties_illustration.json, the numbers quoted with Propositions 1, 2, 4 and 5.
+    """
+    from scipy import stats
+
+    from src.v2.gates import cp_lower, es_alpha
+    from src.v2.policy import evaluate
+    from src.v2.r2 import corridor_samples, network_draw, policy_of
+    from src.v2.setups import make_econ
+    product, econ, seed, n = make_product(BASE), make_econ(BASE), BASE["seed"], 200_000
+    steps = np.arange(0, 12 * econ.allowance_max_steps + 1, econ.allowance_step_h)
+    out: dict = {}
+    fig, (a, b) = plt.subplots(1, 2, figsize=(6.3, 2.7))
+    cases = (("no origin misses", dict(origin_roll_p_normal=0.0, origin_roll_p_congested=0.0), OK[0]),
+             ("1 in 10 misses a weekly sailing", {}, OK[3]))
+    for name, over, col in cases:                        # Proposition 1: direct route, intensive setpoint
+        params = make_params(BASE, **over)
+        d = corridor_samples("C5", params, seed, network_draw(params, seed, n))["C5-direct"]
+        D = contract_deadline(corridor_by_id("C5"), params, BASE["deadline_slack_h"])
+        o = evaluate(d.model, policy_of(d.model, "int"), d.X, product, econ)
+        ontime = np.array([(o.elapsed - s <= D).mean() for s in steps])
+        breach = float((o.excess > 0).mean())
+        ok = np.flatnonzero(ontime >= econ.service)
+        astar = float(steps[ok[0]]) if len(ok) else None
+        out[name] = dict(breach=breach, es=float(es_alpha(o.excess, econ.alpha)), ontime_0=float(ontime[0]),
+                         ontime_max=float(ontime[-1]), a_star_h=astar,
+                         a_star_price=None if astar is None else astar / econ.allowance_step_h * econ.allowance_price_per_step)
+        a.plot(steps, ontime, color=col, lw=1.6)
+        a.plot(steps, np.full(len(steps), breach), color=col, lw=1.2, ls="--")
+        if astar is not None:
+            a.plot([astar], [ontime[ok[0]]], "o", color=col, ms=4)
+            a.annotate(f"$a^*$ = {astar:.0f} h", (astar, ontime[ok[0]]), (astar + 6, 0.66), fontsize=7, ha="left",
+                       arrowprops=dict(arrowstyle="-", lw=0.6))
+    a.axhline(econ.service, color="black", ls=":", lw=1)
+    a.text(4, econ.service + 0.015, "service requirement", fontsize=7)
+    a.set_xlabel("schedule allowance (h)", fontsize=8)
+    a.set_ylabel("probability")
+    a.set_xticks(range(0, 241, 48))
+    a.set_ylim(0, 1.04)
+    a.set_title("(a) Allowance moves the promise only", fontsize=8)
+    params = make_params(BASE)                            # Proposition 2: the hub connection
+    hub = build_route_model(next(r for r in nw.candidate_routes(corridor_by_id("C5")) if r.route_id == "C5-via-KHH"), params)
+    B, c = float(hub.h0[hub.hub_stage]), float(hub.mct)
+    S = np.linspace(0, 120, 1201)
+    for w, col in ((168.0, OK[3]), (48.0, OK[0])):
+        m = np.zeros(len(S))
+        for k in (1, 2):
+            m = np.where(B - S + (k - 1) * w < c, k, m)
+        b.plot(S, w * m, color=col, lw=1.6, label=f"wait {w:.0f} h")
+    b.axvline(B - c, color="black", ls=":", lw=1)
+    b.text(B - c - 2, 96, f"buffer $-$ connection\ntime = {B - c:.0f} h", fontsize=7, ha="right")
+    b.set_xlabel("lateness of the feeder at the hub (h)", fontsize=8)
+    b.set_ylabel("added transit time (h)")
+    b.set_yticks(range(0, 169, 48))
+    b.set_title("(b) Feeder lateness is a cliff", fontsize=8)
+    b.legend(fontsize=7, frameon=False, loc="lower right")
+    b.set_xticks(range(0, 121, 24))
+    handles = [Line2D([], [], color=OK[0], lw=1.6, label=cases[0][0]), Line2D([], [], color=OK[3], lw=1.6, label=cases[1][0]),
+               Line2D([], [], color="black", lw=1.6, label="on time"), Line2D([], [], color="black", lw=1.2, ls="--", label="breach")]
+    fig.legend(handles=handles, loc="lower center", ncol=2, fontsize=7, frameon=False, bbox_to_anchor=(0.28, -0.16))
+    fig.tight_layout()
+    save(fig, "fig6_properties")
+    out["hub"] = dict(buffer_h=B, connection_h=c, free_lateness_h=B - c)
+    h = corridor_samples("C5", params, seed, network_draw(params, seed, n))["C5-via-KHH"]   # Proposition 4
+    I = evaluate(h.model, policy_of(h.model, "int"), h.X, product, econ)
+    T = evaluate(h.model, policy_of(h.model, "miss"), h.X, product, econ)
+    G = (T.z - product.ratio * T.elapsed) / (1.0 - product.ratio)
+    spoil = lambda o: np.minimum(econ.pi_z(product) * o.excess, product.value_usd)   # noqa: E731
+    rate = econ.cool_int_per_day(product) - econ.cool_std_per_day
+    out["trigger"] = dict(route="C5-via-KHH", transit_days=float(T.elapsed.mean() / 24), standard_days=float(G.mean() / 24),
+                          energy_saving=float(rate / 24 * G.mean()), fee=float(econ.setpoint_fee_usd * T.fire.mean()),
+                          added_spoilage=float((spoil(T) - spoil(I)).mean()), cost_difference=float((T.cost - I.cost).mean()),
+                          usd_per_excess_seh=float(econ.pi_z(product)), saving_per_day=float(rate),
+                          days_of_saving_per_excess_seh=float(econ.pi_z(product) / rate))
+    k = np.arange(1001)                                   # Proposition 5: exact pass probabilities, n = 1,000
+    passes = np.array([cp_lower(int(i), 1000) >= econ.service for i in k])
+    out["confirmation_n1000"] = {str(t): float(stats.binom.pmf(k, 1000, t)[passes].sum()) for t in (0.94, 0.945, 0.9499)}
+    (OUT / "properties_illustration.json").write_text(json.dumps(out, indent=2))
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     cal = pd.read_csv(CALIBRATION_CSV, dtype=str, keep_default_na=False)
@@ -1071,7 +1152,7 @@ def main() -> None:
     tab_setpoint(td); tab_setpoint(td, full=True)
     g = route_counts(); tab_route_choice(g); tab_cost(); tab_gate(pw); tab_screen(st)
     tab_calibration_full(cal); tab_legs(); tab_dwell(); tab_importance(); tab_acceptance()
-    fig1(); fig2(tw); fig3(scan, td); fig4(g); fig5(pw)
+    fig1(); fig2(tw); fig3(scan, td); fig4(g); fig5(pw); fig6()
     (OUT / "run_config.json").write_text(json.dumps(dict(
         script=Path(__file__).name, calibration_sha256=calibration_hash(), code=code_version(),
         inputs=["data_v2/calibration.csv", "results/v2/r5_thresholds", "results/v2/r4_map", "results/v2/r5_map_exo",

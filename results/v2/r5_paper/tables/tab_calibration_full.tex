@@ -1,154 +1,154 @@
 {\scriptsize\setlength{\tabcolsep}{3pt}
-\begin{longtable}{p{4.4cm}p{2.9cm}p{1.0cm}p{8.4cm}}
+\begin{longtable}{p{4.4cm}p{2.9cm}p{9.6cm}}
 \caption{Calibration parameters of the instance}\label{tab:calibration_full}\\
 \toprule
-Parameter & Value & Status & Source or basis \\
+Parameter & Value & Source or basis \\
 \midrule
 \endfirsthead
 \toprule
-Parameter & Value & Status & Source or basis \\
+Parameter & Value & Source or basis \\
 \midrule
 \endhead
 \bottomrule
 \endfoot
-Service speed (kn) & 14 & assumed & Service speed assumed for legs without a published transit. \\
-Time per intermediate call (h) & 19.2 & assumed & UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original \\
-Largest detour ratio of a hub route & 1.25 & assumed & hub route admitted only if detour ratio $\leq$ 1.25 \\
-Service counting rule & see basis & assumed & A service is counted on a leg when its rotation is documented in a 2022--2026 source, it carries the container northbound between the two ports with at most two intermediate calls, without backtracking and without calling another destination of the study in between, and its transit is within 48 h of the leg's. The same-carrier count is the largest number of counted services of one carrier; the all-carrier count is all counted services. Re-booking on any counted service with evenly spaced departures is assumed and unverified; blank sailings are not netted out. \\
-Hours in a week & 168 & sourced & structural: 7 x 24 h \\
-Candidate hubs & Hong Kong, Singapore, Kaohsiung & assumed & candidate hub set (structural) \\
-Busan: region, role, position & NE Asia; destination; 35.10 N, 129.04 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Cat Lai: region, role, position & SE Asia; origin; 10.76 N, 106.79 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Da Nang: region, role, position & SE Asia; call; 16.12 N, 108.22 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Hong Kong: region, role, position & NE Asia; hub; 22.33 N, 114.12 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Hakata: region, role, position & NE Asia; call; 33.60 N, 130.40 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Hai Phong: region, role, position & SE Asia; origin; 20.84 N, 106.77 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Kaohsiung: region, role, position & NE Asia; hub; 22.60 N, 120.28 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Ningbo: region, role, position & NE Asia; call; 29.93 N, 121.85 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Qinzhou: region, role, position & NE Asia; call; 21.70 N, 108.60 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Shanghai: region, role, position & NE Asia; destination; 31.35 N, 121.60 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Shekou: region, role, position & NE Asia; call; 22.48 N, 113.88 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Singapore: region, role, position & SE Asia; hub; 1.26 N, 103.82 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Taichung: region, role, position & NE Asia; call; 24.30 N, 120.50 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Tokyo: region, role, position & NE Asia; destination; 35.62 N, 139.78 E & assumed & region as grouped in the port performance index; approximate terminal position \\
-Cat Lai--Busan: published transit (h) & none & assumed & none published: distance /\allowbreak  14 kn + port calls \\
-Cat Lai--Busan: transit used (h) & 142.8 & assumed & derived: 1999 nm (Pub. 151) /\allowbreak  14 kn \\
-Cat Lai--Busan: intermediate calls & none & sourced & documented rotation \\
-Cat Lai--Busan: weekly services, same carrier & 1 & assumed & PIL KCI and CNC KI8, different carriers; the two have port-for-port identical rotations launched autumn 2025, possibly one shared or slot-shared loop (the all-carrier count would then be 1); ONE KVT /\allowbreak  MSC FE6 and the Maersk loop have no documented rotation; HMM ICN-1 has 3 intermediate calls \\
-Cat Lai--Busan: weekly services, all carriers & 2 & assumed & PIL KCI and CNC KI8, different carriers; the two have port-for-port identical rotations launched autumn 2025, possibly one shared or slot-shared loop (the all-carrier count would then be 1); ONE KVT /\allowbreak  MSC FE6 and the Maersk loop have no documented rotation; HMM ICN-1 has 3 intermediate calls \\
-Cat Lai--Shanghai: published transit (h) & none & assumed & none published: distance /\allowbreak  14 kn + port calls \\
-Cat Lai--Shanghai: transit used (h) & 139.1 & assumed & derived: 1679 nm (Pub. 151) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
-Cat Lai--Shanghai: intermediate calls & Ningbo & sourced & documented rotation \\
-Cat Lai--Shanghai: weekly services, same carrier & 1 & assumed & SITC; PIL KCI /\allowbreak  CNC KI8 call Busan first, Interasia calls Tokyo first \\
-Cat Lai--Shanghai: weekly services, all carriers & 1 & assumed & SITC; PIL KCI /\allowbreak  CNC KI8 call Busan first, Interasia calls Tokyo first \\
-Cat Lai--Tokyo: published transit (h) & 168 & sourced & CMP-TYO \textasciitilde{}7 d, ONE pro-forma \\
-Cat Lai--Tokyo: transit used (h) & 168 & assumed & derived from (CMP-TYO \textasciitilde{}7 d, ONE pro-forma) \\
-Cat Lai--Tokyo: intermediate calls & none & sourced & documented rotation \\
-Cat Lai--Tokyo: weekly services, same carrier & 1 & assumed & ONE JTi (7 d); ONE JID (CMP-Kobe-Tokyo \textasciitilde{}10 d) excluded, 3 d slower than the 7 d transit kept for the leg; JTV3 (2018) historical, JSM3 $>$2 calls, CNC JTVS no rotation, Interasia 4 calls \\
-Cat Lai--Tokyo: weekly services, all carriers & 1 & assumed & ONE JTi (7 d); ONE JID (CMP-Kobe-Tokyo \textasciitilde{}10 d) excluded, 3 d slower than the 7 d transit kept for the leg; JTV3 (2018) historical, JSM3 $>$2 calls, CNC JTVS no rotation, Interasia 4 calls \\
-Hai Phong--Busan: published transit (h) & 144 & assumed & Haiphong-Busan 5 d 5 h to \textasciitilde{}6 d, aggregator SEC; upper end; unverified: no carrier-published transit \\
-Hai Phong--Busan: transit used (h) & 144 & assumed & derived from (Haiphong-Busan 5 d 5 h to \textasciitilde{}6 d, aggregator SEC; upper end; unverified: no carrier-published transit) \\
-Hai Phong--Busan: intermediate calls & Shekou & sourced & documented rotation \\
-Hai Phong--Busan: weekly services, same carrier & 1 & assumed & ONE KCS; SITC calls Shanghai first; Maersk no rotation \\
-Hai Phong--Busan: weekly services, all carriers & 1 & assumed & ONE KCS; SITC calls Shanghai first; Maersk no rotation \\
-Hai Phong--Tokyo: published transit (h) & 168 & sourced & HPH-TYO \textasciitilde{}7 d via Kaohsiung, ONE pro-forma \\
-Hai Phong--Tokyo: transit used (h) & 168 & assumed & derived from (HPH-TYO \textasciitilde{}7 d via Kaohsiung, ONE pro-forma) \\
-Hai Phong--Tokyo: intermediate calls & Kaohsiung, Hakata & sourced & documented rotation \\
-Hai Phong--Tokyo: weekly services, same carrier & 1 & assumed & ONE JVH; SITC calls Shanghai first; COSCO 3 intermediate calls \\
-Hai Phong--Tokyo: weekly services, all carriers & 1 & assumed & ONE JVH; SITC calls Shanghai first; COSCO 3 intermediate calls \\
-Cat Lai--Hong Kong: published transit (h) & none & assumed & none published: distance /\allowbreak  14 kn + port calls \\
-Cat Lai--Hong Kong: transit used (h) & 84.7 & assumed & derived: 917 nm (Pub. 151) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
-Cat Lai--Hong Kong: intermediate calls & Da Nang & sourced & documented rotation \\
-Cat Lai--Hong Kong: weekly services, same carrier & 1 & assumed & Interasia/\allowbreak Wan Hai joint loop = one service; JTV3 (2018) historical \\
-Cat Lai--Hong Kong: weekly services, all carriers & 1 & assumed & Interasia/\allowbreak Wan Hai joint loop = one service; JTV3 (2018) historical \\
-Hai Phong--Hong Kong: published transit (h) & none & assumed & none published: distance /\allowbreak  14 kn + port calls \\
-Hai Phong--Hong Kong: transit used (h) & 53.27 & assumed & derived: 477 nm (Pub. 151) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
-Hai Phong--Hong Kong: intermediate calls & Qinzhou/Nansha & sourced & documented rotation \\
-Hai Phong--Hong Kong: weekly services, same carrier & 1 & assumed & COSCO HPH-Qinzhou-HK and HASCO HPH-Nansha-HK, two carriers; Wan Hai /\allowbreak  SITC HPH-HK loops have no documented rotation \\
-Hai Phong--Hong Kong: weekly services, all carriers & 2 & assumed & COSCO HPH-Qinzhou-HK and HASCO HPH-Nansha-HK, two carriers; Wan Hai /\allowbreak  SITC HPH-HK loops have no documented rotation \\
-Hai Phong--Kaohsiung: published transit (h) & 48 & sourced & ONE East Asia-Japan Service 2026, JVH northbound transit table HPH to KHH 2 d (verified) \\
-Hai Phong--Kaohsiung: transit used (h) & 48 & assumed & derived: ONE East Asia-Japan Service 2026, JVH northbound transit table HPH to KHH 2 d (verified) \\
-Hai Phong--Kaohsiung: intermediate calls & none & sourced & documented rotation \\
-Hai Phong--Kaohsiung: weekly services, same carrier & 1 & assumed & ONE JVH only \\
-Hai Phong--Kaohsiung: weekly services, all carriers & 1 & assumed & ONE JVH only \\
-Hong Kong--Busan: published transit (h) & 120 & sourced & HK-Pusan 4-7 d; median of AX2 4, KC2/\allowbreak KCI 5, AX1 7 \\
-Hong Kong--Busan: transit used (h) & 120 & assumed & derived from (HK-Pusan 4-7 d; median of AX2 4, KC2/\allowbreak KCI 5, AX1 7) \\
-Hong Kong--Busan: intermediate calls & none & sourced & documented rotation \\
-Hong Kong--Busan: weekly services, same carrier & 4 & assumed & ONE AX1/\allowbreak AX2/\allowbreak KC2/\allowbreak KCI, all ONE; blank sailings in 1-2 of 5 weeks not netted out \\
-Hong Kong--Busan: weekly services, all carriers & 4 & assumed & ONE AX1/\allowbreak AX2/\allowbreak KC2/\allowbreak KCI, all ONE; blank sailings in 1-2 of 5 weeks not netted out \\
-Hong Kong--Tokyo: published transit (h) & 120 & assumed & LCH-TYO 9 d minus LCH-HKG 4 d, 2018 pro-forma (derived) \\
-Hong Kong--Tokyo: transit used (h) & 120 & assumed & derived from (LCH-TYO 9 d minus LCH-HKG 4 d, 2018 pro-forma (derived)) \\
-Hong Kong--Tokyo: intermediate calls & none & sourced & documented rotation \\
-Hong Kong--Tokyo: weekly services, same carrier & 1 & assumed & COSCO HK-Xiamen-Tokyo and Interasia/\allowbreak Wan Hai HK-Shekou-Xiamen-Tokyo; JTV3 (2018) historical; ONE JSM/\allowbreak JSM3 backtrack to Singapore \\
-Hong Kong--Tokyo: weekly services, all carriers & 2 & assumed & COSCO HK-Xiamen-Tokyo and Interasia/\allowbreak Wan Hai HK-Shekou-Xiamen-Tokyo; JTV3 (2018) historical; ONE JSM/\allowbreak JSM3 backtrack to Singapore \\
-Hong Kong--Shanghai: published transit (h) & none & assumed & none published: distance /\allowbreak  14 kn + port calls \\
-Hong Kong--Shanghai: transit used (h) & 78.06 & assumed & derived: 824 nm (Pub. 151, Hong Kong table; 831 in the Shanghai table) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
-Hong Kong--Shanghai: intermediate calls & Taichung/Keelung & sourced & documented rotation \\
-Hong Kong--Shanghai: weekly services, same carrier & 1 & assumed & HASCO; Interasia calls Tokyo first \\
-Hong Kong--Shanghai: weekly services, all carriers & 1 & assumed & HASCO; Interasia calls Tokyo first \\
-Kaohsiung--Tokyo: published transit (h) & none & assumed & none published: distance /\allowbreak  14 kn + port calls \\
-Kaohsiung--Tokyo: transit used (h) & 115.7 & assumed & derived: 1352 nm (searoute network) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
-Kaohsiung--Tokyo: intermediate calls & Taichung/Keelung & sourced & documented rotation \\
-Kaohsiung--Tokyo: weekly services, same carrier & 1 & assumed & ONE JVH KHH-Hakata-Tokyo and Evergreen/\allowbreak YM KHH-Taipei-Tokyo; the Port of Tokyo liner list's count of '$\geq$ 8 loops calling both Kaohsiung and Tokyo' is unchecked for direction and carrier \\
-Kaohsiung--Tokyo: weekly services, all carriers & 2 & assumed & ONE JVH KHH-Hakata-Tokyo and Evergreen/\allowbreak YM KHH-Taipei-Tokyo; the Port of Tokyo liner list's count of '$\geq$ 8 loops calling both Kaohsiung and Tokyo' is unchecked for direction and carrier \\
-Share of voyages in the congested regime & 0.30 & assumed & 30\% congested share in mixed populations \\
-Regime coupling across ports & 1 & assumed & 1.0 = one shared regional regime; each port follows it with that probability, else draws its own regime with the same marginal (0 = port-specific) \\
-Mean berth wait, normal, SE Asia (h) & 7.4 & sourced & CPPI 2023, SE Asia average arrival hours 7.4 h ($<$5,000 TEU) \\
-Mean berth wait, normal, NE Asia (h) & 6.2 & sourced & CPPI 2023, NE Asia average arrival hours 6.2 h (1,501-5,000 TEU) \\
-Mean berth wait, congested hub (h) & 48 & assumed & Low end of the reported range of 2--7 d (Singapore, 2024). \\
-Mean berth wait, congested, other ports (h) & 24 & assumed & 24 h mean berthing lateness at non-hub ports in congestion (intra-Asia lateness not published) \\
-Common share of a hub's berth wait & 0.80 & assumed & Chosen so that the reported share can be imposed as a total: 0.8 of a hub's berthing delay is common to all vessels calling there in a scenario; with independent waits, late feeders alone gave a congested missed-sailing share of 0.46--0.47, above every reported share. \\
-Planned origin dwell (h) & 36 & sourced & reefer export dwell 1-2 d, midpoint \\
-Shortest origin dwell (h) & 24 & sourced & reefer cut-off 24 h \\
-Origin dwell, standard deviation (h) & 7.3 & assumed & 1-2 d read as a 90\% band of +/\allowbreak -12 h gives sd 7.3 h \\
-Planned hub connection buffer (h) & 60 & assumed & Midpoint of the reported planned connection buffer of 2--3 d. \\
-Minimum connection time (h) & 24 & assumed & minimum connection time 24 h (not published) \\
-Onward departure, standard deviation (h) & 6 & assumed & 6 h yard/\allowbreak departure noise of the onward vessel \\
-Wait per missed sailing at hub, common value (h) & 168 & sourced & A weekly loop; used only when one common wait is imposed. \\
-Most sailings missed at one port & 2 & assumed & 0, 1 or 2 sailings \\
-Missed-sailing share at hub, normal & 0.20 & assumed & assumed transfer of Singapore all-cargo shares to HK/\allowbreak KHH reefers; Seatrade/\allowbreak Ocean Insights Oct-2020 article read in the original: Singapore 19.2\% in Sep 2019 (pre-congestion; Tanjung Pelepas 13.8\%); total share; target 0.20 \\
-Missed-sailing share at hub, congested & 0.42 & assumed & the single peak month is used as the congested-regime mean, and Singapore all-cargo shares are transferred to HK/\allowbreak KHH reefers; Seatrade/\allowbreak Ocean Insights Dec-2020 article read in the original: Singapore 40\% (Nov 2020), 42\% (Dec 2020); 33.3\% Aug, 30.2\% Sep 2020; target 0.42 = observed peak, matching the peak-congestion regime (48 h hub waits) \\
-Next sailing also missed, normal & 0.20 & sourced & second roll or blank sailing, 0.2 \\
-Next sailing also missed, congested & 0.35 & sourced & 0.3-0.4 congested, midpoint \\
-How the hub share is imposed & as a total & assumed & Modeling choice. The reported ratio is the share of cargo leaving on a different vessel, that is, a total; the model's own probability of a roll is set so that total misses match it. The alternative adds the reported share to the misses caused by late feeders. \\
-Planned destination dwell (h) & Busan 115.2; Shanghai 81.6; Tokyo 72 & assumed & all-box forwarder statistic used for reefers; Tokyo value assumed; Cogoport monthly import dwell, 40-month median (verified): Busan 4.8 d, Shanghai 3.4 d; reported range Busan 3.6-5.4 d, Shanghai \textasciitilde{}3 d; Tokyo 3.0 d (Cogoport Tokyo median 5.6 d flagged suspect) \\
-Shortest destination dwell (h) & 12 & assumed & destination dwell $\geq$ 12 h \\
-Destination dwell, standard deviation (h) & 12 & assumed & 12 h container-level import dwell noise (forwarder six-month ranges \textasciitilde{}1-2 d wide) \\
-Extra destination dwell, congested, mean (h) & 48 & assumed & congestion adds Exp(48 h) import dwell (cf. Shanghai 6.8-7.8 d vs \textasciitilde{}3 d) \\
-Sailing time, coefficient of variation & 0.05 & assumed & sea-time noise sd 5\% of nominal \\
-Shortest sailing time, margin below plan & 0.25 & assumed & sea time never shorter than 75\% of nominal \\
-Rule for the wait per missed sailing & per leg, same carrier & assumed & Per leg, same carrier: a week divided by the same-carrier service count of the leg. Alternatives: the all-carrier count, or one common value. Re-booking on another sailing is unverified booking flexibility. \\
-Wait per missed sailing at origin, common value (h) & 168 & sourced & A weekly loop; used only when one common wait is imposed. \\
-Missed sailings at the origin modeled & yes & assumed & Every route, direct ones included, can miss sailings at the origin; a rolled container is re-booked on the next eligible first-leg departure, the downstream itinerary shifts by the wait, and the hub connection is planned afresh. \\
-Origin missed-sailing probability, normal (reference) & 0.10 & assumed & origin roll/\allowbreak cut-off/\allowbreak blank-sailing probability = half the sourced total hub missed-sailing share (0.20); origin rolls are rarer than transshipment rolls (no origin-specific share published); varied in the study \\
-Origin missed-sailing probability, congested (reference) & 0.21 & assumed & half the sourced total congested hub missed-sailing share (0.42); varied in the study; second roll (blank/\allowbreak full next sailing) uses the probabilities that the next sailing is also missed \\
-Hub-specific planned buffer & none & assumed & The reported planned buffer is 2--3 d. Matching the reported mean transshipment dwell (Hong Kong 5.7--6.7 d, Kaohsiung 7.5--8.9 d) with a 168 h wait needs about 4--6 d, which is a fit to dwell and not a reported buffer; it is used only in the robustness runs. \\
-Standard setpoint ($^\circ$C) & 10 & sourced & (Maersk +8 to +10 C); Paull 2014: 10 C recommended \\
-Intensive setpoint ($^\circ$C) & 6 & sourced & Nguyen \& Woolf 2016: 6 C up to 4 weeks without chilling injury \\
-Lowest admissible setpoint ($^\circ$C) & 5 & sourced & no setpoint below 5 C \\
-Shelf life at the standard setpoint (h) & 720 & assumed & Packaged fruit: the carrier's commodity database gives 30--35 d at 8--10 C, of which the lower end is used; fruit in modified-atmosphere bags is reported to keep 35 d at 10 C. In ordinary air storage the figure is 14 d at 10 C. \\
-Decay ratio $r$ (reference) & 0.73 & assumed & decay ratio for 10 to 6 C ranges 0.60 (Ea 84) to 0.86 (Ea 25); 0.73 = midpoint \\
-Shelf life required on receipt (d) & 14 & assumed & buyer requires 14 d of shelf life on receipt (minimum-life-on-receipt rule) \\
-Quality limit (SEH) & 384 & assumed & derived: shelf life minus 24 h per day required on receipt \\
-Cargo value (USD per FEU) & 20{,}000 & assumed & USD 10-40k per FEU, midpoint 20k; unverified aggregator \\
-Reefer cost, intensive setpoint (USD per day) & 96 & assumed & intensive cooling cost = standard x (ambient - intensive)/\allowbreak (ambient - standard), ambient = 30 C heat-load scaling \\
-Spoilage loss per SEH of excess damage (USD) & 1667 & assumed & Derived: cargo value divided by the excess damage at which the full value is lost. \\
-Freight (USD per FEU) & 1518 & assumed & (Drewry IACI composite USD 1,518/\allowbreak FEU (all box types)); same freight on every route of a corridor; reefer premium unverified \\
-Reefer cost, standard setpoint (USD per day) & 80 & sourced & Maersk SG reefer electricity SGD 103/\allowbreak day \textasciitilde{} USD 76/\allowbreak day; keep USD 80/\allowbreak day \\
-Ambient temperature for cooling cost ($^\circ$C) & 30 & assumed & intensive cooling cost = standard x (ambient - intensive)/\allowbreak (ambient - standard), ambient = 30 C heat-load scaling \\
-Setpoint-change fee (USD) & 100 & sourced & Maersk Set-Point Change Charge USD 100 (Vietnam) \\
-Allowance step (h) & 12 & assumed & path-level schedule allowance in 12 h steps \\
-Price of allowance (USD per step) & 100 & assumed & USD 100 per 12 h of later delivery promise (\textasciitilde{}0.5\% of cargo value per day) \\
-Allowance cap (steps) & 20 & assumed & at most 20 steps (240 h) of path-level allowance \\
-Excess damage at which the full value is lost (SEH) & 12 & assumed & The spoilage loss reaches the full cargo value at 12 SEH beyond the quality limit. \\
-Expected-shortfall target $\Gamma$ (SEH) & 24 & assumed & Modeling choice; varied in the study. \\
-Breach limit $\beta$ & 0.10 & assumed & (Codex class tolerance 10\%); mapped to breach probability P(Y$>$0) $\leq$ 0.10 \\
-Expected-shortfall level & 0.90 & assumed & ES level 0.90 \\
-On-time service requirement & 0.95 & assumed & on-time service target 0.95 \\
-Deadline reading (reference) & buyer-fixed & assumed & Buyer-fixed: planned gate-to-gate transit of the corridor's direct service plus slack, the same for every route. Route-own: the chosen route's planned transit plus slack. Both readings are reported. \\
-Deadline slack (h) & 72 & assumed & slack 72 h over the planned transit \\
-When the trigger acts & when the miss is known & assumed & Post-hub intensive cooling starts when the trigger is revealed: on hub arrival for feeder delay, and when the booked onward vessel departs for a missed onward sailing; one setpoint-change fee per change. \\
-Transshipment freight minus direct freight (USD) & 0 & assumed & transshipment freight minus direct freight; 0 = equal freight (no reefer freight per route found) \\
+Service speed (kn) & 14 & Service speed assumed for legs without a published transit. \\
+Time per intermediate call (h) & 19.2 & UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original \\
+Largest detour ratio of a hub route & 1.25 & hub route admitted only if detour ratio $\leq$ 1.25 \\
+Service counting rule & see basis & A service is counted on a leg when its rotation is documented in a 2022--2026 source, it carries the container northbound between the two ports with at most two intermediate calls, without backtracking and without calling another destination of the study in between, and its transit is within 48 h of the leg's. The same-carrier count is the largest number of counted services of one carrier; the all-carrier count is all counted services. Re-booking on any counted service with evenly spaced departures is assumed and unverified; blank sailings are not netted out. \\
+Hours in a week & 168 & structural: 7 x 24 h \\
+Candidate hubs & Hong Kong, Singapore, Kaohsiung & candidate hub set (structural) \\
+Busan: region, role, position & NE Asia; destination; 35.10 N, 129.04 E & region as grouped in the port performance index; approximate terminal position \\
+Cat Lai: region, role, position & SE Asia; origin; 10.76 N, 106.79 E & region as grouped in the port performance index; approximate terminal position \\
+Da Nang: region, role, position & SE Asia; call; 16.12 N, 108.22 E & region as grouped in the port performance index; approximate terminal position \\
+Hong Kong: region, role, position & NE Asia; hub; 22.33 N, 114.12 E & region as grouped in the port performance index; approximate terminal position \\
+Hakata: region, role, position & NE Asia; call; 33.60 N, 130.40 E & region as grouped in the port performance index; approximate terminal position \\
+Hai Phong: region, role, position & SE Asia; origin; 20.84 N, 106.77 E & region as grouped in the port performance index; approximate terminal position \\
+Kaohsiung: region, role, position & NE Asia; hub; 22.60 N, 120.28 E & region as grouped in the port performance index; approximate terminal position \\
+Ningbo: region, role, position & NE Asia; call; 29.93 N, 121.85 E & region as grouped in the port performance index; approximate terminal position \\
+Qinzhou: region, role, position & NE Asia; call; 21.70 N, 108.60 E & region as grouped in the port performance index; approximate terminal position \\
+Shanghai: region, role, position & NE Asia; destination; 31.35 N, 121.60 E & region as grouped in the port performance index; approximate terminal position \\
+Shekou: region, role, position & NE Asia; call; 22.48 N, 113.88 E & region as grouped in the port performance index; approximate terminal position \\
+Singapore: region, role, position & SE Asia; hub; 1.26 N, 103.82 E & region as grouped in the port performance index; approximate terminal position \\
+Taichung: region, role, position & NE Asia; call; 24.30 N, 120.50 E & region as grouped in the port performance index; approximate terminal position \\
+Tokyo: region, role, position & NE Asia; destination; 35.62 N, 139.78 E & region as grouped in the port performance index; approximate terminal position \\
+Cat Lai--Busan: published transit (h) & none & none published: distance /\allowbreak  14 kn + port calls \\
+Cat Lai--Busan: transit used (h) & 142.8 & derived: 1999 nm (Pub. 151) /\allowbreak  14 kn \\
+Cat Lai--Busan: intermediate calls & none & documented rotation \\
+Cat Lai--Busan: weekly services, same carrier & 1 & PIL KCI and CNC KI8, different carriers; the two have port-for-port identical rotations launched autumn 2025, possibly one shared or slot-shared loop (the all-carrier count would then be 1); ONE KVT /\allowbreak  MSC FE6 and the Maersk loop have no documented rotation; HMM ICN-1 has 3 intermediate calls \\
+Cat Lai--Busan: weekly services, all carriers & 2 & PIL KCI and CNC KI8, different carriers; the two have port-for-port identical rotations launched autumn 2025, possibly one shared or slot-shared loop (the all-carrier count would then be 1); ONE KVT /\allowbreak  MSC FE6 and the Maersk loop have no documented rotation; HMM ICN-1 has 3 intermediate calls \\
+Cat Lai--Shanghai: published transit (h) & none & none published: distance /\allowbreak  14 kn + port calls \\
+Cat Lai--Shanghai: transit used (h) & 139.1 & derived: 1679 nm (Pub. 151) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
+Cat Lai--Shanghai: intermediate calls & Ningbo & documented rotation \\
+Cat Lai--Shanghai: weekly services, same carrier & 1 & SITC; PIL KCI /\allowbreak  CNC KI8 call Busan first, Interasia calls Tokyo first \\
+Cat Lai--Shanghai: weekly services, all carriers & 1 & SITC; PIL KCI /\allowbreak  CNC KI8 call Busan first, Interasia calls Tokyo first \\
+Cat Lai--Tokyo: published transit (h) & 168 & CMP-TYO \textasciitilde{}7 d, ONE pro-forma \\
+Cat Lai--Tokyo: transit used (h) & 168 & derived from (CMP-TYO \textasciitilde{}7 d, ONE pro-forma) \\
+Cat Lai--Tokyo: intermediate calls & none & documented rotation \\
+Cat Lai--Tokyo: weekly services, same carrier & 1 & ONE JTi (7 d); ONE JID (CMP-Kobe-Tokyo \textasciitilde{}10 d) excluded, 3 d slower than the 7 d transit kept for the leg; JTV3 (2018) historical, JSM3 $>$2 calls, CNC JTVS no rotation, Interasia 4 calls \\
+Cat Lai--Tokyo: weekly services, all carriers & 1 & ONE JTi (7 d); ONE JID (CMP-Kobe-Tokyo \textasciitilde{}10 d) excluded, 3 d slower than the 7 d transit kept for the leg; JTV3 (2018) historical, JSM3 $>$2 calls, CNC JTVS no rotation, Interasia 4 calls \\
+Hai Phong--Busan: published transit (h) & 144 & Haiphong-Busan 5 d 5 h to \textasciitilde{}6 d, aggregator SEC; upper end; unverified: no carrier-published transit \\
+Hai Phong--Busan: transit used (h) & 144 & derived from (Haiphong-Busan 5 d 5 h to \textasciitilde{}6 d, aggregator SEC; upper end; unverified: no carrier-published transit) \\
+Hai Phong--Busan: intermediate calls & Shekou & documented rotation \\
+Hai Phong--Busan: weekly services, same carrier & 1 & ONE KCS; SITC calls Shanghai first; Maersk no rotation \\
+Hai Phong--Busan: weekly services, all carriers & 1 & ONE KCS; SITC calls Shanghai first; Maersk no rotation \\
+Hai Phong--Tokyo: published transit (h) & 168 & HPH-TYO \textasciitilde{}7 d via Kaohsiung, ONE pro-forma \\
+Hai Phong--Tokyo: transit used (h) & 168 & derived from (HPH-TYO \textasciitilde{}7 d via Kaohsiung, ONE pro-forma) \\
+Hai Phong--Tokyo: intermediate calls & Kaohsiung, Hakata & documented rotation \\
+Hai Phong--Tokyo: weekly services, same carrier & 1 & ONE JVH; SITC calls Shanghai first; COSCO 3 intermediate calls \\
+Hai Phong--Tokyo: weekly services, all carriers & 1 & ONE JVH; SITC calls Shanghai first; COSCO 3 intermediate calls \\
+Cat Lai--Hong Kong: published transit (h) & none & none published: distance /\allowbreak  14 kn + port calls \\
+Cat Lai--Hong Kong: transit used (h) & 84.7 & derived: 917 nm (Pub. 151) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
+Cat Lai--Hong Kong: intermediate calls & Da Nang & documented rotation \\
+Cat Lai--Hong Kong: weekly services, same carrier & 1 & Interasia/\allowbreak Wan Hai joint loop = one service; JTV3 (2018) historical \\
+Cat Lai--Hong Kong: weekly services, all carriers & 1 & Interasia/\allowbreak Wan Hai joint loop = one service; JTV3 (2018) historical \\
+Hai Phong--Hong Kong: published transit (h) & none & none published: distance /\allowbreak  14 kn + port calls \\
+Hai Phong--Hong Kong: transit used (h) & 53.27 & derived: 477 nm (Pub. 151) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
+Hai Phong--Hong Kong: intermediate calls & Qinzhou/Nansha & documented rotation \\
+Hai Phong--Hong Kong: weekly services, same carrier & 1 & COSCO HPH-Qinzhou-HK and HASCO HPH-Nansha-HK, two carriers; Wan Hai /\allowbreak  SITC HPH-HK loops have no documented rotation \\
+Hai Phong--Hong Kong: weekly services, all carriers & 2 & COSCO HPH-Qinzhou-HK and HASCO HPH-Nansha-HK, two carriers; Wan Hai /\allowbreak  SITC HPH-HK loops have no documented rotation \\
+Hai Phong--Kaohsiung: published transit (h) & 48 & ONE East Asia-Japan Service 2026, JVH northbound transit table HPH to KHH 2 d (verified) \\
+Hai Phong--Kaohsiung: transit used (h) & 48 & derived: ONE East Asia-Japan Service 2026, JVH northbound transit table HPH to KHH 2 d (verified) \\
+Hai Phong--Kaohsiung: intermediate calls & none & documented rotation \\
+Hai Phong--Kaohsiung: weekly services, same carrier & 1 & ONE JVH only \\
+Hai Phong--Kaohsiung: weekly services, all carriers & 1 & ONE JVH only \\
+Hong Kong--Busan: published transit (h) & 120 & HK-Pusan 4-7 d; median of AX2 4, KC2/\allowbreak KCI 5, AX1 7 \\
+Hong Kong--Busan: transit used (h) & 120 & derived from (HK-Pusan 4-7 d; median of AX2 4, KC2/\allowbreak KCI 5, AX1 7) \\
+Hong Kong--Busan: intermediate calls & none & documented rotation \\
+Hong Kong--Busan: weekly services, same carrier & 4 & ONE AX1/\allowbreak AX2/\allowbreak KC2/\allowbreak KCI, all ONE; blank sailings in 1-2 of 5 weeks not netted out \\
+Hong Kong--Busan: weekly services, all carriers & 4 & ONE AX1/\allowbreak AX2/\allowbreak KC2/\allowbreak KCI, all ONE; blank sailings in 1-2 of 5 weeks not netted out \\
+Hong Kong--Tokyo: published transit (h) & 120 & LCH-TYO 9 d minus LCH-HKG 4 d, 2018 pro-forma (derived) \\
+Hong Kong--Tokyo: transit used (h) & 120 & derived from (LCH-TYO 9 d minus LCH-HKG 4 d, 2018 pro-forma (derived)) \\
+Hong Kong--Tokyo: intermediate calls & none & documented rotation \\
+Hong Kong--Tokyo: weekly services, same carrier & 1 & COSCO HK-Xiamen-Tokyo and Interasia/\allowbreak Wan Hai HK-Shekou-Xiamen-Tokyo; JTV3 (2018) historical; ONE JSM/\allowbreak JSM3 backtrack to Singapore \\
+Hong Kong--Tokyo: weekly services, all carriers & 2 & COSCO HK-Xiamen-Tokyo and Interasia/\allowbreak Wan Hai HK-Shekou-Xiamen-Tokyo; JTV3 (2018) historical; ONE JSM/\allowbreak JSM3 backtrack to Singapore \\
+Hong Kong--Shanghai: published transit (h) & none & none published: distance /\allowbreak  14 kn + port calls \\
+Hong Kong--Shanghai: transit used (h) & 78.06 & derived: 824 nm (Pub. 151, Hong Kong table; 831 in the Shanghai table) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
+Hong Kong--Shanghai: intermediate calls & Taichung/Keelung & documented rotation \\
+Hong Kong--Shanghai: weekly services, same carrier & 1 & HASCO; Interasia calls Tokyo first \\
+Hong Kong--Shanghai: weekly services, all carriers & 1 & HASCO; Interasia calls Tokyo first \\
+Kaohsiung--Tokyo: published transit (h) & none & none published: distance /\allowbreak  14 kn + port calls \\
+Kaohsiung--Tokyo: transit used (h) & 115.7 & derived: 1352 nm (searoute network) /\allowbreak  14 kn + 1 x 19.2 h port call (UNCTAD Review of Maritime Transport 2025, world median container-ship time in port 0.8 d, per intermediate call; not checked against the original) \\
+Kaohsiung--Tokyo: intermediate calls & Taichung/Keelung & documented rotation \\
+Kaohsiung--Tokyo: weekly services, same carrier & 1 & ONE JVH KHH-Hakata-Tokyo and Evergreen/\allowbreak YM KHH-Taipei-Tokyo; the Port of Tokyo liner list's count of '$\geq$ 8 loops calling both Kaohsiung and Tokyo' is unchecked for direction and carrier \\
+Kaohsiung--Tokyo: weekly services, all carriers & 2 & ONE JVH KHH-Hakata-Tokyo and Evergreen/\allowbreak YM KHH-Taipei-Tokyo; the Port of Tokyo liner list's count of '$\geq$ 8 loops calling both Kaohsiung and Tokyo' is unchecked for direction and carrier \\
+Share of voyages in the congested regime & 0.30 & 30\% congested share in mixed populations \\
+Regime coupling across ports & 1 & 1.0 = one shared regional regime; each port follows it with that probability, else draws its own regime with the same marginal (0 = port-specific) \\
+Mean berth wait, normal, SE Asia (h) & 7.4 & CPPI 2023, SE Asia average arrival hours 7.4 h ($<$5,000 TEU) \\
+Mean berth wait, normal, NE Asia (h) & 6.2 & CPPI 2023, NE Asia average arrival hours 6.2 h (1,501-5,000 TEU) \\
+Mean berth wait, congested hub (h) & 48 & Low end of the reported range of 2--7 d (Singapore, 2024). \\
+Mean berth wait, congested, other ports (h) & 24 & 24 h mean berthing lateness at non-hub ports in congestion (intra-Asia lateness not published) \\
+Common share of a hub's berth wait & 0.80 & Chosen so that the reported share can be imposed as a total: 0.8 of a hub's berthing delay is common to all vessels calling there in a scenario; with independent waits, late feeders alone gave a congested missed-sailing share of 0.46--0.47, above every reported share. \\
+Planned origin dwell (h) & 36 & reefer export dwell 1-2 d, midpoint \\
+Shortest origin dwell (h) & 24 & reefer cut-off 24 h \\
+Origin dwell, standard deviation (h) & 7.3 & 1-2 d read as a 90\% band of +/\allowbreak -12 h gives sd 7.3 h \\
+Planned hub connection buffer (h) & 60 & Midpoint of the reported planned connection buffer of 2--3 d. \\
+Minimum connection time (h) & 24 & minimum connection time 24 h (not published) \\
+Onward departure, standard deviation (h) & 6 & 6 h yard/\allowbreak departure noise of the onward vessel \\
+Wait per missed sailing at hub, common value (h) & 168 & A weekly loop; used only when one common wait is imposed. \\
+Most sailings missed at one port & 2 & 0, 1 or 2 sailings \\
+Missed-sailing share at hub, normal & 0.20 & assumed transfer of Singapore all-cargo shares to HK/\allowbreak KHH reefers; Seatrade/\allowbreak Ocean Insights Oct-2020 article read in the original: Singapore 19.2\% in Sep 2019 (pre-congestion; Tanjung Pelepas 13.8\%); total share; target 0.20 \\
+Missed-sailing share at hub, congested & 0.42 & the single peak month is used as the congested-regime mean, and Singapore all-cargo shares are transferred to HK/\allowbreak KHH reefers; Seatrade/\allowbreak Ocean Insights Dec-2020 article read in the original: Singapore 40\% (Nov 2020), 42\% (Dec 2020); 33.3\% Aug, 30.2\% Sep 2020; target 0.42 = observed peak, matching the peak-congestion regime (48 h hub waits) \\
+Next sailing also missed, normal & 0.20 & second roll or blank sailing, 0.2 \\
+Next sailing also missed, congested & 0.35 & 0.3-0.4 congested, midpoint \\
+How the hub share is imposed & as a total & Modeling choice. The reported ratio is the share of cargo leaving on a different vessel, that is, a total; the model's own probability of a roll is set so that total misses match it. The alternative adds the reported share to the misses caused by late feeders. \\
+Planned destination dwell (h) & Busan 115.2; Shanghai 81.6; Tokyo 72 & all-box forwarder statistic used for reefers; Tokyo value assumed; Cogoport monthly import dwell, 40-month median (verified): Busan 4.8 d, Shanghai 3.4 d; reported range Busan 3.6-5.4 d, Shanghai \textasciitilde{}3 d; Tokyo 3.0 d (Cogoport Tokyo median 5.6 d flagged suspect) \\
+Shortest destination dwell (h) & 12 & destination dwell $\geq$ 12 h \\
+Destination dwell, standard deviation (h) & 12 & 12 h container-level import dwell noise (forwarder six-month ranges \textasciitilde{}1-2 d wide) \\
+Extra destination dwell, congested, mean (h) & 48 & congestion adds Exp(48 h) import dwell (cf. Shanghai 6.8-7.8 d vs \textasciitilde{}3 d) \\
+Sailing time, coefficient of variation & 0.05 & sea-time noise sd 5\% of nominal \\
+Shortest sailing time, margin below plan & 0.25 & sea time never shorter than 75\% of nominal \\
+Rule for the wait per missed sailing & per leg, same carrier & Per leg, same carrier: a week divided by the same-carrier service count of the leg. Alternatives: the all-carrier count, or one common value. Re-booking on another sailing is unverified booking flexibility. \\
+Wait per missed sailing at origin, common value (h) & 168 & A weekly loop; used only when one common wait is imposed. \\
+Missed sailings at the origin modeled & yes & Every route, direct ones included, can miss sailings at the origin; a rolled container is re-booked on the next eligible first-leg departure, the downstream itinerary shifts by the wait, and the hub connection is planned afresh. \\
+Origin missed-sailing probability, normal (reference) & 0.10 & origin roll/\allowbreak cut-off/\allowbreak blank-sailing probability = half the sourced total hub missed-sailing share (0.20); origin rolls are rarer than transshipment rolls (no origin-specific share published); varied in the study \\
+Origin missed-sailing probability, congested (reference) & 0.21 & half the sourced total congested hub missed-sailing share (0.42); varied in the study; second roll (blank/\allowbreak full next sailing) uses the probabilities that the next sailing is also missed \\
+Hub-specific planned buffer & none & The reported planned buffer is 2--3 d. Matching the reported mean transshipment dwell (Hong Kong 5.7--6.7 d, Kaohsiung 7.5--8.9 d) with a 168 h wait needs about 4--6 d, which is a fit to dwell and not a reported buffer; it is used only in the robustness runs. \\
+Standard setpoint ($^\circ$C) & 10 & (Maersk +8 to +10 C); Paull 2014: 10 C recommended \\
+Intensive setpoint ($^\circ$C) & 6 & Nguyen \& Woolf 2016: 6 C up to 4 weeks without chilling injury \\
+Lowest admissible setpoint ($^\circ$C) & 5 & no setpoint below 5 C \\
+Shelf life at the standard setpoint (h) & 720 & Packaged fruit: the carrier's commodity database gives 30--35 d at 8--10 C, of which the lower end is used; fruit in modified-atmosphere bags is reported to keep 35 d at 10 C. In ordinary air storage the figure is 14 d at 10 C. \\
+Decay ratio $r$ (reference) & 0.73 & decay ratio for 10 to 6 C ranges 0.60 (Ea 84) to 0.86 (Ea 25); 0.73 = midpoint \\
+Shelf life required on receipt (d) & 14 & buyer requires 14 d of shelf life on receipt (minimum-life-on-receipt rule) \\
+Quality limit (SEH) & 384 & derived: shelf life minus 24 h per day required on receipt \\
+Cargo value (USD per FEU) & 20{,}000 & USD 10-40k per FEU, midpoint 20k; unverified aggregator \\
+Reefer cost, intensive setpoint (USD per day) & 96 & intensive cooling cost = standard x (ambient - intensive)/\allowbreak (ambient - standard), ambient = 30 C heat-load scaling \\
+Spoilage loss per SEH of excess damage (USD) & 1667 & Derived: cargo value divided by the excess damage at which the full value is lost. \\
+Freight (USD per FEU) & 1518 & (Drewry IACI composite USD 1,518/\allowbreak FEU (all box types)); same freight on every route of a corridor; reefer premium unverified \\
+Reefer cost, standard setpoint (USD per day) & 80 & Maersk SG reefer electricity SGD 103/\allowbreak day \textasciitilde{} USD 76/\allowbreak day; keep USD 80/\allowbreak day \\
+Ambient temperature for cooling cost ($^\circ$C) & 30 & intensive cooling cost = standard x (ambient - intensive)/\allowbreak (ambient - standard), ambient = 30 C heat-load scaling \\
+Setpoint-change fee (USD) & 100 & Maersk Set-Point Change Charge USD 100 (Vietnam) \\
+Allowance step (h) & 12 & path-level schedule allowance in 12 h steps \\
+Price of allowance (USD per step) & 100 & USD 100 per 12 h of later delivery promise (\textasciitilde{}0.5\% of cargo value per day) \\
+Allowance cap (steps) & 20 & at most 20 steps (240 h) of path-level allowance \\
+Excess damage at which the full value is lost (SEH) & 12 & The spoilage loss reaches the full cargo value at 12 SEH beyond the quality limit. \\
+Expected-shortfall target $\Gamma$ (SEH) & 24 & Modeling choice; varied in the study. \\
+Breach limit $\beta$ & 0.10 & (Codex class tolerance 10\%); mapped to breach probability P(Y$>$0) $\leq$ 0.10 \\
+Expected-shortfall level & 0.90 & ES level 0.90 \\
+On-time service requirement & 0.95 & on-time service target 0.95 \\
+Deadline reading (reference) & buyer-fixed & Buyer-fixed: planned gate-to-gate transit of the corridor's direct service plus slack, the same for every route. Route-own: the chosen route's planned transit plus slack. Both readings are reported. \\
+Deadline slack (h) & 72 & slack 72 h over the planned transit \\
+When the trigger acts & when the miss is known & Post-hub intensive cooling starts when the trigger is revealed: on hub arrival for feeder delay, and when the booked onward vessel departs for a missed onward sailing; one setpoint-change fee per change. \\
+Transshipment freight minus direct freight (USD) & 0 & transshipment freight minus direct freight; 0 = equal freight (no reefer freight per route found) \\
 \end{longtable}
-\par\emph{Notes.} ``Assumed'': a modeling choice, an unverified or secondary source, or a value derived from a source (midpoint, conversion, transfer). Leg and port rows list the network geometry and service counts. SEH: standard-equivalent hours; FEU: forty-foot container; CPPI: Container Port Performance Index. Carrier and service names (for example ONE JVH) are those of the published schedules. Port codes in the basis column: HPH Hai Phong, CMP Cai Mep, LCH Laem Chabang, HK Hong Kong, KHH Kaohsiung, TYO Tokyo, SG Singapore.
+\par\emph{Notes.} Leg and port rows list the network geometry and service counts. SEH: standard-equivalent hours; FEU: forty-foot container; CPPI: Container Port Performance Index. Carrier and service names (for example ONE JVH) are those of the published schedules. Port codes in the basis column: HPH Hai Phong, CMP Cai Mep, LCH Laem Chabang, HK Hong Kong, KHH Kaohsiung, TYO Tokyo, SG Singapore.
 }
